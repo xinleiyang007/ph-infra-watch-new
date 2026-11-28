@@ -1,8 +1,22 @@
 {
   "schema_version": "discovery-leads-1.0",
-  "generated_at": "2026-11-28T10:36:18+00:00",
+  "generated_at": "2026-11-28T21:48:04+00:00",
   "source_note": "RSS feeds and Google News site-restricted discovery indexes; not a complete registry or verified projects. Links may be Google News redirect URLs.",
   "leads": [
+    {
+      "id": "b9db0d3b7d3b945d97ea",
+      "title": "Solar-powered irrigation projects give Laoag farmers hope amid strong El Niño By Leilanie Adriano LAOAG CITY – Farmers in this city are gaining renewed confidence in sustaining agricultural production amid the looming threat of a strong El Niño after the turno",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZlIzZlZ5OGxpQnhScXd4SFdJanVUNkoxRkl5UDFLakdGNTdvdWN2eEVUSW5wRzk3aTNOS2lpdkJBVnhXdG0wZUxaQk11SWFrZ1FycFdPaWRtVURWVWxHM0xXaWY1ZnN1MnRIZU1RZFhZN1NDSDBRM29SNmk1ZFhsSWhBWFpDRTBlZGhmSEE3bEFMRDExSllmb3k2QTBJOUtOZ2lQdFpWTWdqUFRqejVqajFDOUNhdzF3cklSZXpURjFtS3NnblpNTFRPdU0zdmRBQWZ1R2hCYlZBOWM?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-28T02:30:12+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "Solar-powered irrigation projects give Laoag farmers hope amid strong El Niño By Leilanie Adriano LAOAG CITY – Farmers in this city are gaining renewed confidence in sustaining agricultural production amid the looming threat of a strong El Niño after the turnover of six solar-powered irrigation projects to strategic fa",
+      "review_status": "unverified_discovery"
+    },
     {
       "id": "de9327f828bd30c27b41",
       "title": "[Vantage Point] The Legarda-Leviste solar empire: From government contracts to private billions - Rappler",
@@ -116,6 +130,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "5028dd7cca435a185728",
+      "title": "VinEnergo Breaks Ground On 126 MWp Solar Power Project In The Philippines, Advancing Strategic Cooperation With The Department Of Energy - iHarare News",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNU0hHZmFicjlHcHpXSzRGVUYwejNtVkswYmZfTFZYZl9XaGs1YmlXUTZxSlRKaktUNzNBbm1mZ3FpMHpLTDFCeXhEN1RfeGNMb180Vk4wZmxJYXpJb3p0dk0yaTJvdndlSTFBYWZ1T294SHFjM0JydlZTNGY4dlZKLS1xc0xET1EtSGszdE94dmVSTFUyRU1BaFFickg5TzduclVTdGR2WTBwRWF5TDBheEdEeEZmMkVYcEdWbGN0VU9VQ0dMSjFTMkFPM0VSU2YwSnd5OVVWYzZ2c0trbFlQS1N2THB5RUVHNlpMNUtnaWNBd2RELUF2TWxhcXdCdkJoRTEyQzF0b2VWZ1JsakFBNU9FVkxueHh2?oc=5",
+      "publisher": "iHarare News",
+      "source_label": "菲律宾充电桩新闻",
+      "source_id": "ev_ph",
+      "source_method": "google_news_search",
+      "category_hint": "ev_charging",
+      "published_at": "2026-11-27T14:05:50+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "VinEnergo Breaks Ground On 126 MWp Solar Power Project In The Philippines, Advancing Strategic Cooperation With The Department Of Energy iHarare News",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "cf8c35624a22df819b2d",
       "title": "New Camarines Norte port to serve as PH offshore wind hub - Philippine News Agency",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUDhnYTVlUnF0TDdoQVN5WGcwR1JtWXRkYTZXbXZoYTBfdUhDc09qYTZaTVVVRmx5TUxLeEtuN1J5T254NjNNcFNZX1BjaXZITWR6bnJxMC0tdF9MNS1SNzgyNWVTZ2F1el9FTVVmSHZyN3E4OGljTnFfdTdUWnFjWEhyczhsZGpnUzhVa3I5VTNVQQ?oc=5",
@@ -155,6 +183,20 @@
       "published_at": "2026-11-27T10:20:04+00:00",
       "first_seen_at": "2026-11-27T10:59:02+00:00",
       "summary_excerpt": "New Camarines Norte port to serve as PH offshore wind hub By Raymond Carl Dela Cruz MANILA – The Philippine Ports Authority (PPA) broke ground for the Pambuhan Offshore Wind Port in Mercedes, Camarines Norte on Friday, a facility expected to serve Facebook",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "58d45387244f6ddcca75",
+      "title": "Data centre testbed powered by green energy among new projects to fuel Jurong Island’s green push - Singapore Economic Development Board (EDB)",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYmlYOGlBTG4taEpJZmItQmdaeVp3cHNFNjQ4VDVMZkpEZE5ub0RqcHNPdHFfb0VGYmlzTjZYMG0teHJKdUx0MV9tMlR2NVp2c28tMG1FaHgzanZpalM4TjgyX2FiMVduNnVFWVBIcU9nZVp3U0kxbDQ2T1NqVzV3YXVEdHJXMG12Q1U5emtMNEViaC1uZ0xaMUY2R25QOFFja0F3dk02Rk5wZXR3R3B0U2RiYzRNUFFIUHZ3clZidDJfZzRMZG5PMW9UVEJ0SF9fSnpJ?oc=5",
+      "publisher": "Singapore Economic Development Board (EDB)",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-27T10:16:46+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "Data centre testbed powered by green energy among new projects to fuel Jurong Island’s green push Singapore Economic Development Board (EDB)",
       "review_status": "unverified_discovery"
     },
     {
@@ -1754,6 +1796,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "d89f1800c310387b383e",
+      "title": "President Ferdinand Ferdinand R. Marcos jr. meets Ming Yang Smart Energy Group chair Zhang Chuanwei on the sidelines of the 33rd APEC Economic Leaders’ Meeting in Shenzhen, China on Friday (Nov 20, 2026). They discussed planned investments, wi - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONllvWGhQaFRGRmx2Unlhb0pxbkN1Vno4XzE0WDJ5OW1teEF3aG45b1ZCbV9kUEtYcGNBXzRfU3hGR1N4WElUVF9BV0NhZDRIeC1reEw1ME1CSVRTNURNQnZ1cDJiVFlSaHloeThlNlJ2eXpjY1RiaXNINDRtNk84UUVDWDFNNHRESWF2QjVQSFpSODZ2VmFSS3hLcFVhVVpfbGNzcFQ1M3BCNmpmcWQ0SGVEV1VyN05ia3d5djVYblY2QjN4Mi1hNV91dFVVSVBwbEQ3cg?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾风电项目新闻",
+      "source_id": "wind_ph",
+      "source_method": "google_news_search",
+      "category_hint": "wind",
+      "published_at": "2026-11-20T13:34:59+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "President Ferdinand Ferdinand R. Marcos jr. meets Ming Yang Smart Energy Group chair Zhang Chuanwei on the sidelines of the 33rd APEC Economic Leaders’ Meeting in Shenzhen, China on Friday (Nov 20, 2026). They discussed planned investments, wi Facebook",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "d638e6c9a59448e686e5",
       "title": "US trade agency to support Philippine’s Infinivan on new domestic subsea cable project - Data Center Dynamics",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmp1bnJwTHZXMFNIQzl2ZDJzUW1rZTh6UGxTZVJNTVlsQzZnRHNQUXJUY0tXODlIM3hxbldVSFBhVDliSk9Kb1gxZ0lYYVhlLVY3OC1QdjBPREJkdmEtN3lZQXgycTY0OG1TZzlZeGtBNktHd0QwREdkbmJtM1l2dU1uWjdjbmE4ckdWZDJueXZCdlpkUkJhclc0azlKbE5Wb2w1QnFkdVQ0eXFqN0tUUV9yZDdLOTBYVkxLeVdIMWlreTNtZDVtOQ?oc=5",
@@ -2440,6 +2496,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "743a84078ad45887eb5d",
+      "title": "DW News. . Could the infrastructure powering chatbots and businesses also support military operations — and potentially become a military target? Data centers have come under attack in the conflicts in the Gulf as well as in Russia and Ukraine. As tensions bet",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR01UaWtDLTl5SXBqZFNCazRGa3lTb2VHdWQxVHljUjJWVzcwaUlib1hJQ2ZBZXFoMVNxZUprWC02U25abTBVS3FVQllEMTBSdElkUzhXS05ha2hPaFRYMWFWQWl1LVhESEM0QzNOWDg0a3lQQUI2b1lfN3czZGV3WUF3Rm9MOWxfOUZEMHBhOG5CR1hKbWViMl96MDN1T0JzT1FRMTJ3SkotMjF2eWhCSmtVc1NoellPeUV5YnRDLUdwS3ptX0liMFJIank2TVJrMS1KdDYzRjFNVlFoajZF?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-15T08:00:00+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "DW News. . Could the infrastructure powering chatbots and businesses also support military operations — and potentially become a military target? Data centers have come under attack in the conflicts in the Gulf as well as in Russia and Ukraine. As tensions between China and Taiwan heat up, Southeast Asia is watching cl",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "6219f656de1f2d48c5a6",
       "title": "DAMAC in serious talks for Australian data centre land - Certified Strategic",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbUhJNzFoTWRqVGlBUHQ2cmJZNDJlXzVxeUlmOUdsQVloRmdEYzExZjVrcjFvcDhHN094NkRaek85RXhLQ2prRWtxblJ0QmNDWjlvbzVNTXEtSFlhV2FjMy1ONXJ0cFRPd3lNZWdZdnp1Rm1CaDMydklCMkZkQnJENzVYOXk1TTQ?oc=5",
@@ -2874,6 +2944,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "b9672878db6600c12b6c",
+      "title": "Solar project gives Negros Occidental P5.6M savings - The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTlmSUVnYmpPWVZOZmVDZVVuUVdZdHRxRi1PbjZpNWlNZEMzZUZoUEN5dUhHZk1zRndxVzJRVk04WExOYnZqOUE2Mm1ENXJ0Y0hCRUpyTXNvYUItLXBob2FKc05MN2JTMzdDUkpxeVJJTnFCNGs4VExPYUZyQzB5bk1RNkwtSjBBWWdfcVZQTzZpdkdvLTVSVExJRlpFM2hmZWtIM2JfWTDSAa4BQVVfeXFMTWpoUkd6Y2Nocm9tQ1NFQlNKaHNNcnZkUno0VzB2Tng4dHY0RUFyQVZDMW1lQWF6bVhhX1hFeGNTakVxMVVnQTlVLXZYckt2dmlReGtHa2c4bE9hU0lGY01femUtQkNLandPUjJScklwWjJaLWp6X3NpcC1qQ0ptM2FsRlZwRFVtNHdFZ3dsdGdxREVtVW5CLWxOcFZIbVlzZk92WFlXeElwS3dnRW9n?oc=5",
+      "publisher": "The Manila Times",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-11T16:05:00+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "Solar project gives Negros Occidental P5.6M savings The Manila Times",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "4981e7d15a9908f55b8a",
       "title": "Notice of Bidding, Instructions to Bidders (ITB), and its Annexes - Department of Energy Philippines",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNXzkwMW5PT3lSUHBwdnhPM0VjaEl5MmtmVkxCSDNVOWVTNl9UU0ZGUV9iRE1oT2phYzJNUDlHZXZxZWhualpLTmxoWk5uSTVqVU5EWDdjN0ZwbzY0d1R5Qm5FQzZLNUhEY3FoSUx5enBLYXNhUGdBaURjcW1EZ3YtT3hreUVKTWNDQi1oQ1JlZ0phc0Ita2hTU1JTaktwRTFZd1BrQ0dqOE1WZ2F1dXN3cnNBVXFWYjZSTDNoX2plVEFLUUdQTVh0SS1DWQ?oc=5",
@@ -2983,6 +3067,34 @@
       "published_at": "2026-11-11T08:00:00+00:00",
       "first_seen_at": "2026-11-27T22:45:21+00:00",
       "summary_excerpt": "UK's Octopus Energy enters PH with investment in 450-MW solar, 350-MWh storage pipeline Power Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "cf5bda32289f8eea370b",
+      "title": "ACEN 9-month profit surges 84% as renewable energy expansion pays off - InsiderPH",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcHNTalZKR2xPQzFqdTBuM3c0Q3ZoMWVWNWg3NDBmZHJGT0VjVjlmWjdyTmo2Nmpmd2kyUkFQSTJEQmxTN1hjWHZSY1NjaXpjTVh5RmV5RDdxbEppYkpmZFUxRnpfbzYtcTFhb3M0eWpvY1FNNGNYSGNYMDJNNGFveHRxWDNoYVpYazlRTjBaeHByQUFi?oc=5",
+      "publisher": "InsiderPH",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "ACEN 9-month profit surges 84% as renewable energy expansion pays off InsiderPH",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "d92440e4b84d107e4ac5",
+      "title": "Thailand's cabinet agreed new rules on noise and water use for data centers on Tuesday, after a review sparked by public concern over an AI-driven construction boom. Read more: https://www.gmanetwork.com/news/topstories/world/1009205/thailand-sets-noise-water-",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3p1THRBM0hlSWVYbWdUckxVd0xFMzhXMU9TMXVJa1NxdXRhYy1ZSUotMmZLT1Bxc0NBYS16YUFxejJJcGJXYlJFN0F1UVFWTkhvT09mRi1xcmF0b1pERmlrdjFLSUgzc2k1MmtUaUdmNmZDXzBqeUlzcFdHT3VsYkdtSjRBMjNfM2FkcDFCczlWMWVDeEEwYTNVd0FxS2p4T0FDX1I2MUprX3JTTUlvN0J6N2lMMGJVRU0xU3BuTi1yeFVhNFp4OXBnU0p6UlFFMzlZ?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "Thailand's cabinet agreed new rules on noise and water use for data centers on Tuesday, after a review sparked by public concern over an AI-driven construction boom. Read more: https://www.gmanetwork.com/news/topstories/world/1009205/thailand-sets-noise-water-use-limits-for-data-centers/story/ Facebook",
       "review_status": "unverified_discovery"
     },
     {
@@ -3350,6 +3462,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "eab10face9ba778059ce",
+      "title": "Trade exec upbeat on AI hub master agreement signing this year MANILA – Signing the master agreement for the proposed artificial intelligence (AI) hub in New Clark City remains possible this year, even without a formal commitment during next week’s 49th ASEAN ",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaV8xVXA1VWpqNjFVNEJkM2RoT0pveFRwMnlFZ3JiMDM2TXZIRjRodnVZSmRSaGdZNVpfa2dnaWp6V2tTYVRKSm5pQWhVdVFHamlQblNBZFcxOVJOakZic1BVY29VOTNIakwzdGFFdVA4ZmdaU0pRZm9idkZZNDVZU3dvR1M2X0w0QU43QXdMQkoyYTFrdXNnR1VFRF83eE5UYjlqeWV4SnN4UXpUV0IwaEFJSTJzaHpuREpBOE8tNWptUGtGcnRDaUh5VE1FeUtET1I3Tg?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-10T08:00:00+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "Trade exec upbeat on AI hub master agreement signing this year MANILA – Signing the master agreement for the proposed artificial intelligence (AI) hub in New Clark City remains possible this year, even without a formal commitment during next week’s 49th ASEAN Summit and Related Summits. Department of Trade and Industry",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "022a76da3549a84d8b5d",
       "title": "Alabat wind farm begins supplying power to Luzon grid - Malaya Business Insight",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2hIVmdBNkhENGZVc0dCRHpjNl8wODVnMVNYN2xQOUs5RkU2MmhGYzRNNEVMaVdRdFRYLVZ4eUNRSTRzQnZZWDJ3Tl9EbjRXOEdnX1IyZlplbnlFd0lobHYtRWt6ZHF2X25CRnp0MWNxdGJFcTFlOUpYS3ExTWIzek04UTRaTVlTYkNuN2trNk45YVFuNmQ3Ug?oc=5",
@@ -3602,6 +3728,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "1338a5260c3e1f7998fc",
+      "title": "Billionaire proposes $11-billion solution to cut the Philippines' soaring electricity rates - The Cool Down",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZUg4ek1RM180LXFvblhuSVRMRFNkUk1yQXRadUJtbktrcGhsRXpFVGxmclZaMzIta0NIVzZJR3hRNTZ2NURmQi1XalZrRkx5SjdNVUo4UTJzejdobXMzQmJTTnlkXzAtWjNFQXEwV2l5SGlzOXBYSnRkdTRnekIxeThackxjS3FsUEZiNmZTTnRkejBGYlVaeVl0c09jemZHQ2diLThXdFVTZ2s?oc=5",
+      "publisher": "The Cool Down",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-11-07T08:00:00+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "Billionaire proposes $11-billion solution to cut the Philippines' soaring electricity rates The Cool Down",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "8d639c80e54104de7a84",
       "title": "Protesters break into Microsoft data center site in Amsterdam as Europe's backlash spreads - Manila Bulletin",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOUMxSlI5dEs2MldUUTlxaGF2by1uc2VkdThmZXFfeGo3VFNIWU5oUGk1eTRCV085akJObHVHSlBNVTJpeE1nU0hXSkFKXzFpX3NDak5ra21NNTR0eV9lR1NsMkg5ZDA2a1VqcUNDcGhCQldwd1l6YUJuLTZMWTZjRHpTWjBERVhWRkNkbVY4WG9CanVhQ0xGc210R215Sk5nVjJVNjBNYlV0M0Nrb0RPTFFLelFBQ3U2NXc?oc=5",
@@ -3725,6 +3865,20 @@
       "published_at": "2026-11-06T08:00:00+00:00",
       "first_seen_at": "2026-11-28T10:36:18+00:00",
       "summary_excerpt": "Data center demonstrators break into Microsoft site in Amsterdam, say more European protests planned DW.com",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "6e46df4a544633e28117",
+      "title": "‘Quid pro quo’ on data centre development expected after US backlash - Pinsent Masons",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEVKVmUzc0VUZU5pSWpsbEItQ0gzVUxhcHFVVUpFei1Sd0c3NVhTdlhsQmJHUFhwdzdwejA2NVdoNDRtZFh6dS1MTGFXd3E1NlRvdUNXcC1NWEVjLTlyX185VEQ3ZmZqcEo3ejNIZUNjRTl1TzB0SU95dHFyQVF1cWZwVTZ1dlJPLWc?oc=5",
+      "publisher": "Pinsent Masons",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "‘Quid pro quo’ on data centre development expected after US backlash Pinsent Masons",
       "review_status": "unverified_discovery"
     },
     {
@@ -4019,6 +4173,34 @@
       "published_at": "2026-11-04T08:00:00+00:00",
       "first_seen_at": "2026-11-26T23:04:03+00:00",
       "summary_excerpt": "Bolt.Earth deploys 1.5 MW EV charging station in Vijayawada, making it Andhra Pradesh’s largest EV charging station BioEnergy Times",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "fb12257c0d443bd3af34",
+      "title": "Democratic blue wave will slow data center construction and force tech to the negotiating table - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNd19xeTZVdWZpWF9fWEtqM1A1MURqNnJrTTlvZHdHc2g5ZXhnSkxYa2VyOU9lMlVOS3VHeEQtZVhRc012WnJTZjdJNzd1dzR6bTI4MkJLME8xNHpZVU44Q0xwbWRrSkZBa3pxaGVTd3RVcG0yVUJIdHFHcDUydDNoX1hNVjZJalB0bmNkakRwZ1RZeTJGVmNqUHhsd2FKaEpKN2VMbzdPWGlWeVVpWEp5dlRTODlfOWQ4ZHBRY3p1ZGJlaTdiOWo0OFA2ckZmY2R3RHl6UW1DOWpLWFctamJubzhNMVQ3Nk5kSGlzRWlQcnVoSzFpMi01LUdBOEc?oc=5",
+      "publisher": "Fortune",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "Democratic blue wave will slow data center construction and force tech to the negotiating table Fortune",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "fc2d633e462d71a3410b",
+      "title": "Ohio just poured onto its existing 125 data center moratoriums. Transparency pushes and grid safeguards could now 'dominate policy agendas' nationwide - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQamUyem9XY3hHV0IwaU8za3l6d1ZXSDRTT2ZQc29NTUY0M0NwNDByM2RrWFpFZ0lCOUxVMXY0Y19XU0pzYWR0SW40MjZwM1lES2l1c0pLaHYtUE5VekxuMGFpUHBjakZvVDA5YWZMV2xVdVZjTm9tUVItLXV6NkYxcTNUSnBMVVpsMkE?oc=5",
+      "publisher": "Fortune",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "first_seen_at": "2026-11-28T21:48:04+00:00",
+      "summary_excerpt": "Ohio just poured onto its existing 125 data center moratoriums. Transparency pushes and grid safeguards could now 'dominate policy agendas' nationwide Fortune",
       "review_status": "unverified_discovery"
     },
     {
@@ -6875,34 +7057,6 @@
       "published_at": "2025-12-03T08:00:00+00:00",
       "first_seen_at": "2026-11-22T06:56:34+00:00",
       "summary_excerpt": "DICT Showcases Philippine Digital Government Breakthroughs at Cambodia’s “Leading Digital Transformation” Forum Department of Information and Communications Technology (DICT)",
-      "review_status": "unverified_discovery"
-    },
-    {
-      "id": "168f02791c19d3a6a0d3",
-      "title": "SUMMARY OF COMMITTED POWER PROJECTS - Department of Energy Philippines",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUjdNV2phREh1aUkxdHBPYlBHN2haWWVKVmVIQXBlLXhSVmlSS3NpSmROdVZZWU5wbUVyam9mdlU2QmtoODFxRThLWk0xUVg5T3ozUmwtamNlRWdJS3dESTJ6LWt5OEMzV2RHZ3NPMVdDSEU0Vk5oYlp3U2FHQWZwbUdR?oc=5",
-      "publisher": "Department of Energy Philippines",
-      "source_label": "DOE 官方信息索引",
-      "source_id": "doe_energy",
-      "source_method": "google_news_search",
-      "category_hint": "energy",
-      "published_at": "2025-11-28T18:57:36+00:00",
-      "first_seen_at": "2026-11-24T01:44:05+00:00",
-      "summary_excerpt": "SUMMARY OF COMMITTED POWER PROJECTS Department of Energy Philippines",
-      "review_status": "unverified_discovery"
-    },
-    {
-      "id": "c18f21c5bd7ec42ae3b7",
-      "title": "VISAYAS INDICATIVE POWER PROJECTS As of 30 September 2025 - Department of Energy Philippines",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TWVkyd0hsTGhfWUpJcThKeW0wUFI2elJaMkNPeE1JaDBqS2JkM0d6RXE2QkNEb3ZBV2FnMnFkbUVITmZsdXJjeW1wWG1KTTVUNXlJY0ozN3hIZmpWS3E0S2xSN3NWR1p0ZGtUajRNaU9QSEV4aUVXcGdxV05PUQ?oc=5",
-      "publisher": "Department of Energy Philippines",
-      "source_label": "DOE 官方信息索引",
-      "source_id": "doe_energy",
-      "source_method": "google_news_search",
-      "category_hint": "energy",
-      "published_at": "2025-11-28T18:56:52+00:00",
-      "first_seen_at": "2026-11-24T12:37:24+00:00",
-      "summary_excerpt": "VISAYAS INDICATIVE POWER PROJECTS As of 30 September 2025 Department of Energy Philippines",
       "review_status": "unverified_discovery"
     }
   ]
