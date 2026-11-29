@@ -1,8 +1,36 @@
 {
   "schema_version": "discovery-leads-1.0",
-  "generated_at": "2026-11-29T10:37:17+00:00",
+  "generated_at": "2026-11-29T21:49:00+00:00",
   "source_note": "RSS feeds and Google News site-restricted discovery indexes; not a complete registry or verified projects. Links may be Google News redirect URLs.",
   "leads": [
+    {
+      "id": "69af7205a38100a8f701",
+      "title": "BBM’s solar dream meets rooftop permit nightmare - Daily Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWXNRb3FGUHFhdjR5ZVEtNGtiV2ZMbDRaMzZGNTVKemo3Z2FZaTlkYk9rZ293ZldvUXYyT091VmJWUHdoelF0VHMxSE1salRHV29lZTJpVGM5cXhhbXdzSUxiUU9oc2hwWS1WWllxUXN1OGcyLXEyV252eDc1dXJMSHI2eVVzLU5U?oc=5",
+      "publisher": "Daily Tribune",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-29T19:04:58+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "BBM’s solar dream meets rooftop permit nightmare Daily Tribune",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "b0bdf575a03ae526565f",
+      "title": "ib vogt secures PHP 12.8B loan for 290-MWp Mindanao solar project - Power Philippines",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHdGUGF0SVRYTWxoeTRpaFdobEFnTmVyTDZyalpHNHVHMTE4Uy1uVmpQSFlhRWlHYk9OUm4xQkJiUDA2aTdsTnZ6MzIxemxOZG5abGtUbi1BXzc1LWx3S3ZqTFpJSnd5eU9LRUxQdkpuS1dQSE14NlpGVmI5YXNvS2NGbnNRM1VFSVd5Mm1yR2p6M3pGMDFoTHdaMA?oc=5",
+      "publisher": "Power Philippines",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-29T16:37:37+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "ib vogt secures PHP 12.8B loan for 290-MWp Mindanao solar project Power Philippines",
+      "review_status": "unverified_discovery"
+    },
     {
       "id": "5304e6372a809185cdcf",
       "title": "Marcos Pushes for Affordable Rooftop Solar Power to Ease Filipino Household Costs - Daily Tribune",
@@ -15,6 +43,20 @@
       "published_at": "2026-11-29T06:44:22+00:00",
       "first_seen_at": "2026-11-29T10:37:17+00:00",
       "summary_excerpt": "Marcos Pushes for Affordable Rooftop Solar Power to Ease Filipino Household Costs Daily Tribune",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "bcf79151a2043f388bac",
+      "title": "Philippines Promotes Household Rooftop Solar Installation, Government Agencies Offer Low-Interest... - 联合日报",
+      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxNaEZRUnNpbXRUdHNNb3hqRFE5bWtXaUJGbTJJdWlFREZXX2JuSWQ1X0tqeng0dHdFR1dYOFNLakZ5a1hHRHdhV0xQLWpQbFVXMUh1VVgwN3RwVnZHYXVLb1phYXJVdEJZMlNCTHdibEY4bk5MTU5sNzJnX1I5Mm5weWZSaVhwbHFpNml2eWZQLXhpSFRXUzFLdVk1N2p6X3Y4U0twNDNxYjFnSGpleWw5M1RpWVloblpJTzd2aFJtZDd6bjl0YnpwLWJLSS10aUpIc0Z0M1V6V2tudFYxOGdMc092a0hwZ2d0M2xLQTlQYWdIVmpOYkkxb1QzeG1DbDNldVZaMFNqRkgzdUhEUlN2WlpaU2paWkJJNHBibWVwbUZZNnZfdGxYM2UwQUJTSEtwTi1zUmtxU3RKb3hfd1ZjS0tjeFFRemYyS0RENVRJUVVYRmdxM25idjQtaUxOVjNmR3FRSC0tcXluVmRrV3BERHZ0dkJNOHVrdVJPYnJLNGYtNFAzNlRkV0JYWnhtYUFULWpyRFIyRi1MQWhFWkhleGhQVDBNMmVSR1R2aHNzRzRFdWhB?oc=5",
+      "publisher": "联合日报",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-29T06:41:53+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "Philippines Promotes Household Rooftop Solar Installation, Government Agencies Offer Low-Interest... 联合日报",
       "review_status": "unverified_discovery"
     },
     {
@@ -813,6 +855,34 @@
       "published_at": "2026-11-25T14:00:05+00:00",
       "first_seen_at": "2026-11-27T10:59:02+00:00",
       "summary_excerpt": "Isinagawa ng Fyt Media ang “Sayang Ang Araw,” isang forum na tumatalakay sa kahulugan at kahalagahan ng energy transition sa pamilyang Pilipino, sa Fersal Hotel, Malakas Street, ngayong Miyerkules. Binigyang diin sa forum kung paano nakatutulong ang solar power para epektibong magamit bilang pangunahing pinagkukunan ng",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "86732d7500a3670534ee",
+      "title": "Isinagawa ng Fyt Media ang “Sayang Ang Araw,” isang forum na tumatalakay sa kahulugan at kahalagahan ng energy transition sa pamilyang Pilipino, sa Fersal Hotel, Malakas Street, ngayong Miyerkules. Binigyang diin sa forum kung paano nakatutulong an - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUZrU1V5NnVNMXdhU3lkd1hQOUlBeU5FVXpXdU9iTTQybnNVU1o0QmFlRV9tc2FqRm5jN2JMSkNjX1FOQkczdF9Xd2g3RTYteGJpT0pqYjFhaGFKOWxQYVNsblRDNVdoc0NtakxiVGdaYW1HMUhUTmF6NE1PN0JIUld1aEpRczVtdXlxWWRzWWlZZ1RrMVhER2dUaTFtMTd3UV9BLUpaN0ZwOHFDMnlINEU5X1BBVTNST1hxb2R0cXZzTUlpNTJPelRvVTNPMDBy?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-25T14:00:05+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "Isinagawa ng Fyt Media ang “Sayang Ang Araw,” isang forum na tumatalakay sa kahulugan at kahalagahan ng energy transition sa pamilyang Pilipino, sa Fersal Hotel, Malakas Street, ngayong Miyerkules. Binigyang diin sa forum kung paano nakatutulong an Facebook",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "0ebcce36fd91bbb9de8e",
+      "title": "MGSP SBAC Bid Bulletin 2023-01 - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iNXkyUmhweHFoUnJoZDhBdllNSGR4M3pyTkhoOFRZa0lrdGdCYlVEbDNzdlNqcm9CZWJqTGhHd1d1c05SNC1hSl9GVWJ4WHpKdE1iVHI0bXFvYlVPTGc?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 项目及招标索引",
+      "source_id": "doe_procurement",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-11-25T13:58:10+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "MGSP SBAC Bid Bulletin 2023-01 Department of Energy Philippines",
       "review_status": "unverified_discovery"
     },
     {
@@ -4022,6 +4092,34 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "53550be7d40025b06f47",
+      "title": "Several Democrats renew calls for datacenter pauses after blue wave - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaVlBaF9ySDJtNHBSYkZBYkVTQ1g4cHlER2ZIYnFzakVsUDBSTXpHVXhLU0lWVU83N05INjluWHZVWnBvcVg3YTlHTG5BU0pHRDFKY1NYYlFRZHBVMlQ2cDJmdzFteTV6NHFiYVpETkd1RThhTGFhdWIzWVVxRWRCQWUtUEFqTDFCU3hXbVk0amwyOWZHdWc?oc=5",
+      "publisher": "The Guardian",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "Several Democrats renew calls for datacenter pauses after blue wave The Guardian",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "2a9d6a601937fc69e687",
+      "title": "Activists breach Microsoft data centre construction site as protests spread in Europe - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWlBqNDNLWm53eHI0c0JoT0pQRWhQTFZ0LU12MEFzNmV2YVNqaEdkbWNPOGl0MG93VFlfUUluLXVoV1JFMnk4OFA0dVdoNm9hU044UjNyTnBfMDdHZmlCbC1QeGZqNFk1VF9ZQ2dLRW9keVNLWl9QX0NrZE55cFU4MXJZaDRZLWJjMFI4QVoxekwybVlydDcwc01UaFJuY1RQLXNienI3eFlPSXpVZHBJX09sMnZRRktxQ2hWNFk2UmtDaGRQbndF?oc=5",
+      "publisher": "Reuters",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "Activists breach Microsoft data centre construction site as protests spread in Europe Reuters",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "80eff236d3166aa5b3b9",
       "title": "Chinese Top DC Charging Station Producer Reshapes Global EV Infrastructure Leadership - EIN News",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVJhR3N4YXQ1YjgtNVdhbUNlMHhqYXlROVJuMmNaV0NKeDhkNGdjUl9xYkFhY3dPbDI4eG51N2MyTGpLTFdwa0RwVmtxUTNaM245OTFwTWtVR1BzU2d1ZmZNenQ4Zmo2b0ZPaWZhd3UzUEdQZDRCN3pYQzJZbjRybUtxN1A2U28ySW5tNVBqZTM4T29SSTB1MVF1MW0taGhKZDgtNHg3Z19Ra19wekhpeTJWWlpBVFFIVWNSUl9OT20xZnp6a2c?oc=5",
@@ -5758,6 +5856,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "ce1450a5b5f837c8f114",
+      "title": "NGA Bid Bulletin - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhMUNsTi1ROE43UUpGdkpMc3pxYW10NDN5Q29YN0tPNkNBd0lvUE5fRG1HOUNySzVURzZ1U0hzdExnMXZhNndpV1g0Yw?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 项目及招标索引",
+      "source_id": "doe_procurement",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-09-22T07:00:00+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "NGA Bid Bulletin Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "7e2fb1c7990f5ea52bb3",
       "title": "Navigate Your Next Career Move - Department of Information and Communications Technology (DICT)",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nUHdvYWk0YklNRXVSVjhKeVB0NlhSWjBBY0M4X3BSV2FRdFZDZi1FMkJYdHJxeTN5TUFzUmVTVzlCRm5rX1pPaFFaSjdkalVRTkZKUFJB?oc=5",
@@ -5783,6 +5895,20 @@
       "published_at": "2026-09-21T07:00:00+00:00",
       "first_seen_at": "2026-11-26T11:02:01+00:00",
       "summary_excerpt": "Invitation to Bid for 2nd Round of MGSP Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "91fd76c48ff8fed63414",
+      "title": "MGSP SBAC BID BULLETIN 2023-02 - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YSEpkTWw0cGRNM001QjlYMl92UWwta3g5bWE1cHktME96T0ZlVzFNWWZWbXhqWW5KcG92UmZuZHdLd3NRd1VVeFR0YkF1b3piSjQ2N2NvaV9ydGVFclE?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 项目及招标索引",
+      "source_id": "doe_procurement",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-09-21T07:00:00+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "MGSP SBAC BID BULLETIN 2023-02 Department of Energy Philippines",
       "review_status": "unverified_discovery"
     },
     {
@@ -6119,6 +6245,20 @@
       "published_at": "2026-08-23T10:18:17+00:00",
       "first_seen_at": "2026-11-22T06:56:34+00:00",
       "summary_excerpt": "Bid Bulletin Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "372a67f6e6269c9460af",
+      "title": "Bid Opportunities - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YbUtOdk5BTlp0aEFieW1Pc3c3aEc0aTFjU0lBUzM1RTI2R2l6U1RaQllzdVY4MjZtOEhielJWckZVaXBFYUYzbzItcVZUYTRKa0FYTmpDTUc5bDlxRmxjbWFMUDlHZHlFTmIwYUZTcFlSanphejNLUQ?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 项目及招标索引",
+      "source_id": "doe_procurement",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-08-23T10:18:13+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "Bid Opportunities Department of Energy Philippines",
       "review_status": "unverified_discovery"
     },
     {
@@ -6906,6 +7046,34 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "017fa59de9a151ee5bfa",
+      "title": "BIDS AND AWARDS COMMITTEE Bid Bulletin No. 1 for 30th Public Bidding for CY 2025 1. PROCUREMENT OF SUPPLY, DELIVERY AND INSTALLA - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ac2hmcnJuMXA1d3FJRGVScmU4ekppS0d0alROQVRjRkZHaS1XV1p2YXhVTVJtbkNWWjBsaTcyQUgzZFNyM3RHOXB2MmxheVdrLXc4c2lla2Y5X0FOeWhrMzkwTnl2Z3h5X29YU0VSMFFRS2NabXRDMkJR?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 项目及招标索引",
+      "source_id": "doe_procurement",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-03-25T23:27:19+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "BIDS AND AWARDS COMMITTEE Bid Bulletin No. 1 for 30th Public Bidding for CY 2025 1. PROCUREMENT OF SUPPLY, DELIVERY AND INSTALLA Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "f8eb345eb8d3f87c3979",
+      "title": "Bid Bulletin No. 1 for 6th Public Bidding for CY 2026 1. DIGITAL LAW LIBRARY SYSTEM - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXd3NkU0VUxYbTJLYTF2TElKMDA1YW1mZzV5WUxlMjNJN2F2V1kyYTJmeWFDWHF3SVlvUEl3WFdVS2QxbDAydUlWbVVPajVyWGgzYTBHR3pNcmhwS3E0NVFLekd4M1JBWlpXbUQ2ZTVaQXdMcGpmWmF0emFMaHk2MFI4QzN5ZnVn?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 项目及招标索引",
+      "source_id": "doe_procurement",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-03-25T20:26:26+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "Bid Bulletin No. 1 for 6th Public Bidding for CY 2026 1. DIGITAL LAW LIBRARY SYSTEM Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "5d34481405ad29421579",
       "title": "BIDS AND AWARDS COMMITTEE Bid Bulletin No. 1 for 5th Public Bidding for CY 2026 1. CLOUD SUBSCRIPTION & DATA CENTER/RELOCATI - Department of Energy Philippines",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd09HUW1nVXZHZEhyVXhxeHJ5eGZzVGphWW9CbkJSYXppNGxYRTVyMmJRN0RCTTkybm1FbWRHRGJOWG1vRGhtcVBZX0ZTbFBKWjJjenAtRGFMY2x4alVLUlA0S1BQQnZja3VUVVhEby1fWlVUNkFsUGY0Tk9fTTNRaDVnemNCRklB?oc=5",
@@ -7057,6 +7225,20 @@
       "published_at": "2026-01-23T08:00:00+00:00",
       "first_seen_at": "2026-11-22T06:56:34+00:00",
       "summary_excerpt": "BCDA Seals USD 200M Deal with ACWA Power to Boost Clean Energy in New Clark City Bases Conversion and Development Authority",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "973cfed4134b5371d7df",
+      "title": "BCDA Seals USD 200M Deal with ACWA Power to Boost Clean Energy in New Clark City - Bases Conversion and Development Authority (BCDA)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmlROFJoX2VIR1VkYUUzT0l5RU1hLVIzUEZnNjF3bHVIQXJpMS1IT2ZnZWYza2dXb1lrdGFJX0diQy1sekdmSlhCZVhlVVpXVkR5Q2Rtc2pkbzRmbFA3bUVqdmtORlhLWjJYZFhNY2tZX2FnRnotdDlQR1dUbjEydTN6dUU0dDlEbEVSQ1V4MXhtdUlWTFNERQ?oc=5",
+      "publisher": "Bases Conversion and Development Authority (BCDA)",
+      "source_label": "BCDA 基础设施索引",
+      "source_id": "bcda_clark",
+      "source_method": "google_news_search",
+      "category_hint": "ict",
+      "published_at": "2026-01-23T08:00:00+00:00",
+      "first_seen_at": "2026-11-29T21:49:00+00:00",
+      "summary_excerpt": "BCDA Seals USD 200M Deal with ACWA Power to Boost Clean Energy in New Clark City Bases Conversion and Development Authority (BCDA)",
       "review_status": "unverified_discovery"
     },
     {
