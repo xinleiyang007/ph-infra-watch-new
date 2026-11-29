@@ -1,8 +1,92 @@
 {
   "schema_version": "discovery-leads-1.0",
-  "generated_at": "2026-11-28T21:48:04+00:00",
+  "generated_at": "2026-11-29T10:37:17+00:00",
   "source_note": "RSS feeds and Google News site-restricted discovery indexes; not a complete registry or verified projects. Links may be Google News redirect URLs.",
   "leads": [
+    {
+      "id": "5304e6372a809185cdcf",
+      "title": "Marcos Pushes for Affordable Rooftop Solar Power to Ease Filipino Household Costs - Daily Tribune",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcXJOUHc4YVA2M3FQQ1EteHNsSzFXX1dKMTBVNFdkQ0dUaDI5dmR6M3QwUnFFVHkwTElsN3pTODlyQUtpNDFBTXI5ZHVDNjJHZVhXa211OWlnRnVfZDR2SVJPR0RHYWtEU0JfY09UaFJJMk52b1Z6STJYaTFRb2hmXzgwcmJ3MkUzaGRDQkdYZUE2MENUVXc?oc=5",
+      "publisher": "Daily Tribune",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-29T06:44:22+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "Marcos Pushes for Affordable Rooftop Solar Power to Ease Filipino Household Costs Daily Tribune",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "f31a37834c31a1d50578",
+      "title": "Rooftop Solar Loans — Marcos Taps GSIS, SSS, Pag-IBIG, Landbank And DBP For Cheaper Home Solar - PhilNews",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONlV0RDI2dDJPbnNUbzlpQlphaDgzOGJFWHdjMlV1bGxMOVFSaXRhVE5TZFdiS2NaV2lHTTkxOUxDYUFSNkJpeGJ3SExTUGZuQjV1b0NEYzVQdjdLc0pZNk5wVlc1S1pMRDZHbm1fODA4SHpyYVZZNmdoenJBb1pVMU9WckI5RFpyR0N4UkFnT1lvOGRPRkFiUS1HRkVOSFhNX1JENWNFM0N0MjdwUlJ2c0VEYVB2MGpkRDNaU2xR?oc=5",
+      "publisher": "PhilNews",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-29T06:10:29+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "Rooftop Solar Loans — Marcos Taps GSIS, SSS, Pag-IBIG, Landbank And DBP For Cheaper Home Solar PhilNews",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "73579a0f0d19deb82d11",
+      "title": "Marcos taps state lenders to make rooftop solar affordable - Inquirer.net",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUlJ4dnMyV19VYUFyLVo2QjlncTlQNDhGREU4MTFzQXlheDFCczJFbmp3X2N4ZERnVGJWUVJxY2x3UDNQbEtwRjl1SWlFd3NFbm9sYjdXUjFwQU5wZW9RZTltTU9UVjh0TXZZRktaMUdkQUR0aFJBbG5ZbkJZNWRuS3RFWXNKdDZiYzVpYlpsdkxWUk92dENQNjhDS1PSAaIBQVVfeXFMTy10TGQyZUxfSnRZUmdFVERYdU9oQUw4bWJjLXc1WHV4UFhFMGNiTnRCVW9oVlV5SjJGamQwZEE4bHppY1NTSm1xNmpXdEg5WlJLdWx5ZkNQMjZBOEoyalRkS29pNVR2MUVaMjc5NzhEazczTFZ4UFhaNFRSRFhJdUk2Yk40eFRQVEF2UVNrLVpVYklucVJMS0lkVFQzMXpyR1BR?oc=5",
+      "publisher": "Inquirer.net",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-29T05:38:00+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "Marcos taps state lenders to make rooftop solar affordable Inquirer.net",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "af4b6f6fe6bab13f2f0f",
+      "title": "Marcos orders cheaper solar financing, targets outage-prone areas - thechronicle.com.ph",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZEl2b3cyWXRCMG5jV0N0UzR2X3duSVhBeWFiRXk3X1h2X2RtWVVnN3NKWWFGdVRaY3JkX1Q5emswZnJPMXBsU3UtU3ZCcGxtQXlwNzI2aUFWQUxkUkdxMV9DX0dEdHcxdlhISUJXU1NMZENDczk3SnhzNmxrUnB3M2Y0VVpxVldZUzZaZ2VnSm5IbC1abExReg?oc=5",
+      "publisher": "thechronicle.com.ph",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-29T05:03:43+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "Marcos orders cheaper solar financing, targets outage-prone areas thechronicle.com.ph",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "0ec4fe78fbe1111589b5",
+      "title": "Financial institutions tapped to offer affordable residential solar loans - GMA Network",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVGktLWNsZkk4Q0VJX0hreDB4cVViV1lsTU92Z0JqMzBJd2lqMVV1cGZKRHVqeWRGLWhZdHFSVmtKWllxSS1EczZZajhGNl9sd0JLbVNIeEZLcVRzZ2dLd2lSM0VuZUtPektmUmM0U21FMC01b2VWRHRvamlHakdUdXkyQUIzUnQ2WWRKTFlXS2wxUjByaXoteFFJU3BPMzZNSHMySFUxQzJhd0RrQmR1NUYwTFQ3cWFnc1ZTVC1WV3VMR18xekxKb2dWMVh3SWvSAdQBQVVfeXFMTTBtYkRJcGNoSjdwQmdjc0Mxem9xd1otT1hVYzl2M0JQblVhZWRiUWIzSnJTVEd5UmNSS1hxUHBDV0tuZFNtdndQZUhkNGZfVG5Bc1hrTjFuM19oWmNSbXVQS21QNnJfdVEwUVVsQUtLMmZiZlhyeFZGNFdQRll3Ym9LY212cFRfaTFQa192Q2s0T2NxUzY4cEhoYWNaOUxVX0RRSUtGWVBBNjVhMUpneG12WlhyQndIVnAyZkVMazZpc2E1T3BlaDRtQ2xQMEo2cThMaXU?oc=5",
+      "publisher": "GMA Network",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-29T04:05:43+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "Financial institutions tapped to offer affordable residential solar loans GMA Network",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "a488a92f96eee39edd7e",
+      "title": "Magat BESS Ruling Sets Connection-Asset Rules - Microgrid Media",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kS3BxUXp4OGxsUmQzdVI0SXZhQ1RseDJBOGZQUkE2ckYyenotWjlZN29VSkpkckVVaEd3T1RWRXN1Zm4xSW9lSERyWHBKNVd1ZlRrams2TEN6dVVELXFnZGowRkFlRjhxS09ZbzV0YTM?oc=5",
+      "publisher": "Microgrid Media",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-11-29T00:34:55+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "Magat BESS Ruling Sets Connection-Asset Rules Microgrid Media",
+      "review_status": "unverified_discovery"
+    },
     {
       "id": "b9db0d3b7d3b945d97ea",
       "title": "Solar-powered irrigation projects give Laoag farmers hope amid strong El Niño By Leilanie Adriano LAOAG CITY – Farmers in this city are gaining renewed confidence in sustaining agricultural production amid the looming threat of a strong El Niño after the turno",
@@ -172,6 +256,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "d8e7711bcc8663b3262c",
+      "title": "Draining water and straining grids: why people across the world are resisting AI data centres - Greenpeace",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU0pfcjUwZDJKYjFtd0tKZERiZHlmNFg3OTc2dDVfNHE0NG0weXFRSFdCME9QTjRPY2tIYlI4eV9EdjBteTAyc1NpN1BNX1NZUjRWbThXQWZVbWVPN1pGb3lPREZybFdpeHhvMFBOcERKSjBra1ZXa2V3X2FKWm5aWGF3X3IyblQ2U2ZF?oc=5",
+      "publisher": "Greenpeace",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-27T10:24:50+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "Draining water and straining grids: why people across the world are resisting AI data centres Greenpeace",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "52228ef3e388f88533e3",
       "title": "New Camarines Norte port to serve as PH offshore wind hub By Raymond Carl Dela Cruz MANILA – The Philippine Ports Authority (PPA) broke ground for the Pambuhan Offshore Wind Port in Mercedes, Camarines Norte on Friday, a facility expected to serve - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNi1XbzFoaUY4UktTWnJZeUsydVhhUDFyOEFMTXI2RDdncXdiWUdXRi0yWGtScnhZcTBzRERKTFZDZDZxcG9ydFJvZlN2MHpXWVpzc2hoX1NOOWh0X0ZOcDRZeGlrdk5RSy1zaU04WFlwSllBeHBydWZnczNqLWMxb25tdmRlb0dhMDZoakJBOUV1MjFtYkdYeDNlZlU1Z0pTX3RteGJ4ODhuek50RTMtcXhKNFBva0wyQXJwdjR4NTZhSGRCeEtlTk5icUtZdVBfalhpbA?oc=5",
@@ -211,6 +309,20 @@
       "published_at": "2026-11-27T08:34:09+00:00",
       "first_seen_at": "2026-11-27T10:59:02+00:00",
       "summary_excerpt": "Will drone strikes drive some Russian data centres underground? Developing Telecoms",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "1c0813e4a3683f60a7dc",
+      "title": "Schneider Electric Launches Ultra-Fast EV Charging and Battery Energy Storage Solutions to Advance Hong Kong’s EV Charging Infrastructure - The Sun Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbEc4M1ZOWTI2V2NmRzRLZ1ZKWFp1blh2XzR6S0VGRWpIRUZjUGlsR2kwM2ZqdGxnSVphRlZEM2FnMElyc2x2YnUzRE5pUHRkalFNU2hUd3NtTW05aFJLZUxXZFJWTzhwSXRnVG9fZ2dLRVJoaHJRckhMSlloY3U1Q05sXy1xeUloQVdiR29tYkc3aWVwaUUtcEVNb2FhdjlGS3UxVi1XRlp6b2loSVZwUkE0VGtJU0tHeHVfODl2S29IbTZCZFNoOVRxVGdLdlNXME9PWGJkanpqSUNjMzE3RjRMVFdGZE54RVo4LWxUZTBlRGItMDhnYnJ5SUhZOXBhMHcxN0hPTDFmTGs?oc=5",
+      "publisher": "The Sun Malaysia",
+      "source_label": "菲律宾充电桩新闻",
+      "source_id": "ev_ph",
+      "source_method": "google_news_search",
+      "category_hint": "ev_charging",
+      "published_at": "2026-11-27T08:15:24+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "Schneider Electric Launches Ultra-Fast EV Charging and Battery Energy Storage Solutions to Advance Hong Kong’s EV Charging Infrastructure The Sun Malaysia",
       "review_status": "unverified_discovery"
     },
     {
@@ -1387,6 +1499,20 @@
       "published_at": "2026-11-23T08:42:05+00:00",
       "first_seen_at": "2026-11-24T23:31:02+00:00",
       "summary_excerpt": "Nearly P60B in bank transactions: CA freezes Leviste’s 54 assets amid AMLC probe Bilyonaryo Business",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "f8441037842831dba42b",
+      "title": "DOE Announces Fuel Price Rollbacks, Easing Costs for Filipino Consumers - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTUlkYzVRb1h2OF9GakppcW9McHI5UlpYTThTZTByWVVJS0hTUWhQUHVEaTZWRzlpdk5aYll1T1BMRTd4M2VCRGp1MkpUcnBFSUV1TWpUdzM0Rm11bnpTUzl3OVgwUGl6U2VENm5FcTFHVFhUc1d3S1ZtWHd1V2tjYW5XNU9WQjUyZnJwV1RpcFB6aVU?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 官方信息索引",
+      "source_id": "doe_energy",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-11-23T08:36:13+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "DOE Announces Fuel Price Rollbacks, Easing Costs for Filipino Consumers Department of Energy Philippines",
       "review_status": "unverified_discovery"
     },
     {
@@ -3882,6 +4008,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "a6708a5a4b46d6d9489d",
+      "title": "Activists break into building site of Microsoft datacentre in Amsterdam | Activism - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTjhvckhKVVg5OFBvdTJtaGNDdU9pdG9pNmh6ZFVNVzhBUWcwWVZ0MEhOYnZGbmhiNTZHck1FRVVPRFZoQS1HbHJISHdlbDJCRUtaa3RHc0lDdFh2MEtEeVJvelltSU16SjNuVmVtT1VZSGxZU3duU2JRb3Y3V2hkenpENTFLT0Fud1FQa3VzRWx0ZmRfU21yQlF1T3lsbzg4eGhXeWtXdzBsY0x4T3NCMkhYVzdQd2Zi?oc=5",
+      "publisher": "The Guardian",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "Activists break into building site of Microsoft datacentre in Amsterdam | Activism The Guardian",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "80eff236d3166aa5b3b9",
       "title": "Chinese Top DC Charging Station Producer Reshapes Global EV Infrastructure Leadership - EIN News",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVJhR3N4YXQ1YjgtNVdhbUNlMHhqYXlROVJuMmNaV0NKeDhkNGdjUl9xYkFhY3dPbDI4eG51N2MyTGpLTFdwa0RwVmtxUTNaM245OTFwTWtVR1BzU2d1ZmZNenQ4Zmo2b0ZPaWZhd3UzUEdQZDRCN3pYQzJZbjRybUtxN1A2U28ySW5tNVBqZTM4T29SSTB1MVF1MW0taGhKZDgtNHg3Z19Ra19wekhpeTJWWlpBVFFIVWNSUl9OT20xZnp6a2c?oc=5",
@@ -3949,6 +4089,20 @@
       "published_at": "2026-11-05T08:00:00+00:00",
       "first_seen_at": "2026-11-27T10:59:02+00:00",
       "summary_excerpt": "'We're not for sale': Americans want to pump brakes on data centres The Star",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "1d7b0f0201642f2f708a",
+      "title": "Datacenters were on the ballot. US voters rejected them - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMjd1X3FyNVRETUU3RUcxaW9aUC1nMFh3NVBfNWtSVWh5UFgwQVNqZ3p2NHYxTjdrZVd6U0lGWlluMkotYjZMaThsZnBpMU5SZ05kbjZXY3kxLTU5SlFRU0lQN0I2OGFvUExIZDRscEpPX0RZV3A5TVhtNS02d2JWNFozSQ?oc=5",
+      "publisher": "The Guardian",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "Datacenters were on the ballot. US voters rejected them The Guardian",
       "review_status": "unverified_discovery"
     },
     {
@@ -4201,6 +4355,20 @@
       "published_at": "2026-11-04T08:00:00+00:00",
       "first_seen_at": "2026-11-28T21:48:04+00:00",
       "summary_excerpt": "Ohio just poured onto its existing 125 data center moratoriums. Transparency pushes and grid safeguards could now 'dominate policy agendas' nationwide Fortune",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "52b57171c59d9becc689",
+      "title": "AboitizPower is taking a 60 percent stake in a 191-MW Bukidnon solar project for P750 million - astig.ph",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc0JXSWZ1TGtLajdBZ2YwQi1RZmw0RHNqZlBOc09mOENvc2t3N18tWk94Vk5qWklURG1tQVR4VFoxMlZEUXc2b3hpeGNhcnJNRHZOanU3WmhNZlFPM2VGSzRNeWRBaEpNM2M4cUFOZzlYdUZFLVh6QVRYekNnQUVoOEY2amNwQy1qZ2Zn?oc=5",
+      "publisher": "astig.ph",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "AboitizPower is taking a 60 percent stake in a 191-MW Bukidnon solar project for P750 million astig.ph",
       "review_status": "unverified_discovery"
     },
     {
@@ -6427,6 +6595,20 @@
       "published_at": "2026-07-03T07:00:00+00:00",
       "first_seen_at": "2026-11-22T07:09:32+00:00",
       "summary_excerpt": "Philippine Bidding Documents Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "d25182e4f0bd47bbbe03",
+      "title": "PPP Center Notice of Transfer and Transition - (PPP) Center of the Philippines",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUtxYmtVdl9sc3kyTFkzbm1vbmxCd1d4OFk3XzJoazlFd25Xeno0bEpUR29QVFdsUkkyckx1WGUyVVRuczBwYmR3N1F6VUxOUmRpeV9MVXpLcFVzRGtXejlvQ0pHM1h4TGdnWk9KOEp5Z3JUZDV4RXgycmlyb1lzZ1laS2lQdw?oc=5",
+      "publisher": "(PPP) Center of the Philippines",
+      "source_label": "PPP Center 项目索引",
+      "source_id": "ppp_infrastructure",
+      "source_method": "google_news_search",
+      "category_hint": "infrastructure",
+      "published_at": "2026-07-03T07:00:00+00:00",
+      "first_seen_at": "2026-11-29T10:37:17+00:00",
+      "summary_excerpt": "PPP Center Notice of Transfer and Transition (PPP) Center of the Philippines",
       "review_status": "unverified_discovery"
     },
     {
