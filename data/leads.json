@@ -1,8 +1,162 @@
 {
   "schema_version": "discovery-leads-1.0",
-  "generated_at": "2026-11-29T21:49:00+00:00",
+  "generated_at": "2026-11-30T11:49:41+00:00",
   "source_note": "RSS feeds and Google News site-restricted discovery indexes; not a complete registry or verified projects. Links may be Google News redirect URLs.",
   "leads": [
+    {
+      "id": "f80f4655493cb4178b16",
+      "title": "EXECUTIVE Secretary Ralph Recto said on Sunday, November 29, 2026, that President Ferdinand Marcos Jr. has ordered efforts to make rooftop solar power more accessible to Filipino households amid rising living costs. FULL STORY: https://www.sunstar.com.ph/manil",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaFBkcjJuYmxhRkZuM25LWXJTRW9DWlp6ZGlaS2czalpLR25pYlZmZzRiR0xYbXdnTGUtVWFSY3ZCMWZ3RWd2ZWZ1ZVBDY2t6eXVwY0JicHNTd1hzNjN3NEpEemVNcjdyWjNHZFJjNUdDM0VJQ0g1UE5WRGV0VUVJemM3UzJVS3oxMXBIdGFNZEdfMzZoejNub2tPbFhYV3NxV0N1Zno5allURGxvazY1VVFkS3Q3RE5CcS10c1FfbmhEWl9WNVpZSDBxYUlwNWRqWkJrMDd6WE5aUVZBMFA4?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-30T11:45:21+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "EXECUTIVE Secretary Ralph Recto said on Sunday, November 29, 2026, that President Ferdinand Marcos Jr. has ordered efforts to make rooftop solar power more accessible to Filipino households amid rising living costs. FULL STORY: https://www.sunstar.com.ph/manila/marcos-orders-push-for-affordable-rooftop-solar-financing-",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "3547643c04c98ab9a3f1",
+      "title": "ib vogt inks loan for Philippine 290-MWp solar, BESS project - report - Renewables Now",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRTNmQWxhVVpFcEVKUU5mOUxwVnJ3c2ZzZEQycUE3WklKZV81RUhGUW9feGE3MXZqQ3VzaTdsQmI4SEZHRDRqYXJzRHJEdkNlWWpWTm5UdG1qUjdBcGhZMkVHd0tZbzJfMFUzUXEyLTRDVTRFb01tNWlwdldoQTJrSzR4S0xsSmhZanJaU2Y3T0U4Q0hUQ0tYSzNLTzRuTzNObGlFeTVQTVhwZw?oc=5",
+      "publisher": "Renewables Now",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-11-30T11:27:33+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "ib vogt inks loan for Philippine 290-MWp solar, BESS project - report Renewables Now",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "79d53c19154e03fd2291",
+      "title": "VinEnergo Breaks Ground On 126 MWp Solar Project In The Philippines - SolarQuarter",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnBoMm9qekxKOGhSZXpLbWJCOFhiaDhKWG9NNm1UT0tRRDFiYUNJQjRwc0xtUWp5UmVwdm1VeVJCaVpBYjZhNWZLeWltbTNNSnVOREprQUFINkF0QkxOVFN5emJwVGdrVGVYS0lyemVobkdOSDZNeWtXd25ST1VOWWhRa0tJMGFxeGFrSGtHdGNHdFhyNGhXLWdnSUtXNVlKcjFER0Mwcw?oc=5",
+      "publisher": "SolarQuarter",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-11-30T11:18:29+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "VinEnergo Breaks Ground On 126 MWp Solar Project In The Philippines SolarQuarter",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "ffaaec83993245b06ed0",
+      "title": "ib vogt Secures PHP 12.8 Billion Financing For 290-MWp Solar And Storage Project In Philippines - SolarQuarter",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR3dLQ1g2M0pSTTBQRjJJRGthd2JacG5kYzhIUXlSLXVuV2F4WHZfc0ttTzJyLWdDS0FWLWxQdmlCLWtSeDZIeG5PM2FJMEVrYUs0UTRrOE5QS25IYklSdWN1TTNVY0VFLThBS0F0MG9EY2VmZEN6Ym93cjdTM19tS2JzMU5SeWFOSVRSb2YwMlRWMHVsR2h5ZnBEWDRqM3dHTEVZRl9MYzduSnFvWkMwMzdlWUNiemVCN1BBQkFaR2hrVlFVaDdZaFFrTm4?oc=5",
+      "publisher": "SolarQuarter",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-11-30T11:01:50+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "ib vogt Secures PHP 12.8 Billion Financing For 290-MWp Solar And Storage Project In Philippines SolarQuarter",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "11f76b5440e2b585f56b",
+      "title": "VinEnergo breaks ground on 126MWp Philippines solar project - PV Tech",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaHYtMnkyZ1h6MjF5aWx2b3ZEYUJEbjZPX003WWdBbEtkYXROQ09FNGt3Sm1uc2tYdzZjUnM4eEVqQTN3Rk9Gc29ScnJPdWgteTJHUVY1UW1XcmhVSUtTZmpyUGFpWERjdkl3MUotazBqZVpyUXQ4X1Jhd19qdGZvSDF3OUFoYkU?oc=5",
+      "publisher": "PV Tech",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-30T10:29:29+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "VinEnergo breaks ground on 126MWp Philippines solar project PV Tech",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "c56600807eb205520fe1",
+      "title": "European opposition mounts to AI data center boom - ABS-CBN",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYUg5b0otTGJTNThjeW9ONVRFVjN0SmVjdHR2Tmx3WTY1dHJ4NEVjT0h5UDBsRG9JY2xCRFU0XzhvVHczMXJFV0ZxaHJ6TFJmcDVxakxHZ2I4bkJIR0Q3X3FBbkgtNER3Z1ZzalNiTGFLZldLa2RCRTYzZ25sYjZacHVKT3YwNXZVWnhUbzRUa0xkMWR0TWFxV3lXUURnMVk4dmZneC1oUFo?oc=5",
+      "publisher": "ABS-CBN",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-30T09:34:46+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "European opposition mounts to AI data center boom ABS-CBN",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "b5162373639a0080da1e",
+      "title": "$11B Donghae AI Data Center: GS Breaks Ground After Fast Permits - Construction Review",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYV92d1RreTIxdVFtWDZidW5OclpWbnppQ2FBOEI4c2N2RlhiTHROYzVxMnFtcnduMmx0clJpWDhFMHJDcG1lWDhGSDRlaExxMzJERnZGZW8zU1NIbXQ0UzBKZGlaSzlHbHYyb2R3RWlFbXVBMDVkTnNIdGVFZ0FmUkp3RjFWemN3R0NZenJ5Rmp5OU9MdDhDLU9xSmI4clUzU1E?oc=5",
+      "publisher": "Construction Review",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-30T09:07:19+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "$11B Donghae AI Data Center: GS Breaks Ground After Fast Permits Construction Review",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "bf5298e1b7ead10b1244",
+      "title": "J&V Energy's 3.77MW Rooftop Solar Project in Indonesia Goes Live; Overseas Revenue Share Climbs to 19% in First Three Quarters - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NelFieFVOTFJmUE5vYWNNQVo5eERhWVdSNUJhTlctbkpNZGhVWlBjS1dqN3lKQWZrZ3lVMENpcHlqdVVsX0ZUMHNzYWlrS0xuanVhWHB4Y1RJclFCWnlpOThCRFZpRWlDcUs4a1RvdjNpR3loVUE?oc=5",
+      "publisher": "BigGo Finance",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-30T08:55:00+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "J&V Energy's 3.77MW Rooftop Solar Project in Indonesia Goes Live; Overseas Revenue Share Climbs to 19% in First Three Quarters BigGo Finance",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "3f06bd3d8d9f7a10d6f3",
+      "title": "VinEnergo turns sod on 126-MWp solar project in the Philippines - Renewables Now",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOampOYmF1RzR4T2JNRlh5R3pUV3dlbzBkXzREYnY4WVNKZVZiaEZGWTE5M3JpbFZKM29RZ201bnNHYkVndGpyNDhxbTltS29tTGZFUHNmTXVEdXRMUEJUZy1EVll2RDZLWmFvSkRpR2pqVUtQQnVyYnhwNE1Ublp3RWRtSGRiNzRUWmJtQjFCaEpfN2Voa3NhVDJVMnQxb2VHT2tHX1BR?oc=5",
+      "publisher": "Renewables Now",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-30T06:01:12+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "VinEnergo turns sod on 126-MWp solar project in the Philippines Renewables Now",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "97c73f6c6cf7a16f0c6e",
+      "title": "Marcos orders push for cheaper rooftop solar financing to ease power bills - jiji press",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HVk1QY1VuYjNoNmtjYVk2N3RTQXJWZ1k1MWZway1XaVZ4aWdfOE5ERVRuZndudHB0R1NGS0MxUTdIamIza2lRZmlPOUJ3VTl0V3h2YVpiNm51d29hS3pjOUFydGZpSks3aHgxTTFnR0x4N1JjYkdZ?oc=5",
+      "publisher": "jiji press",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-30T04:36:58+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "Marcos orders push for cheaper rooftop solar financing to ease power bills jiji press",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "518a7c5a7b0acd692908",
+      "title": "Solar-powered irrigation projects turned over to support Laoag farmers during El Niño - Daily Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdENaU3Rha0lVN0VLQlBudjl5Z2pmanZFcHo1aktaM211czBYdnJ5X09vU3VzQWVjTG1yb1BpaGNsaUo5bkV1S0dsLVBzLXR5LU55Y09teWxBTzBXcmxTTENVc0JFNEctSEJ1TENGWVNuTDZERTA2eEVRby1GS3dXWUpGU0Y4NUg1eTQ0RDY3NlplVERqQ2NOTWRyamxkWFQxLTlNODBtWWRZQnJJckx4Yzd5U1dzM1d3WXJMSU5uV1NlZw?oc=5",
+      "publisher": "Daily Tribune",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-29T21:04:38+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "Solar-powered irrigation projects turned over to support Laoag farmers during El Niño Daily Tribune",
+      "review_status": "unverified_discovery"
+    },
     {
       "id": "69af7205a38100a8f701",
       "title": "BBM’s solar dream meets rooftop permit nightmare - Daily Tribune",
@@ -29,6 +183,20 @@
       "published_at": "2026-11-29T16:37:37+00:00",
       "first_seen_at": "2026-11-29T21:49:00+00:00",
       "summary_excerpt": "ib vogt secures PHP 12.8B loan for 290-MWp Mindanao solar project Power Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "cf28fdcf0ed1a898acaf",
+      "title": "President Marcos Orders Cheaper Solar Financing, Targets Philippines' Outage-Prone Areas - MENAFN.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcHhfOEEyQXhtQmhFcE9yUkFYV2duQjZnNl8zOTdJWFRoMDFUTVcwWVdZbk1XS2R6ZDZMVWR0TXBlV1JUbnJyZzJUZW9xRnNIOTBfV2JoMW80X1VaVEJnLThBUWNQZk5rWFVnWXV1cnFyaC1WNVdkNXVra3lzNjlPM01Xckc2R1RMcVhTZ1ZVTlJfSm9NQzVlZ2hRSnktZ21mNEZzVXNNS2JhOGtwMFlvSjlaTVpjeEk?oc=5",
+      "publisher": "MENAFN.com",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-29T10:34:46+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "President Marcos Orders Cheaper Solar Financing, Targets Philippines' Outage-Prone Areas MENAFN.com",
       "review_status": "unverified_discovery"
     },
     {
@@ -2076,6 +2244,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "d7e64ba39b72e85ebafa",
+      "title": "O&J Discovery Tour makes Cebu stop, bringing electrified mobility closer to Cebuano motorists - BusinessMirror",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHZHOC1RV0ZTQU5sbUttNk1Ta3VQVW1WcFJieFRaZ0xhUEdyb3p2aEhhdDVSVGM4aDdIb3JwQldQZjl1ajRhZmp1Z1ZNVGxMU0xUR3NvR3JkQlpzSnRGZzBCTUFGbE10cXpfcEFReGJJSDdCNV9QWmN1dXc3OTZlODhCQTFBZjM4ZnpESHlhWDJTSVpYdG03aWg1N2JnMjJlY2xxYjBpUjJGX1JyUjlnUE9vcU0tMFoxMXRjZFdPQXA0bFkzU09CY3lUbVdJZw?oc=5",
+      "publisher": "BusinessMirror",
+      "source_label": "菲律宾充电桩新闻",
+      "source_id": "ev_ph",
+      "source_method": "google_news_search",
+      "category_hint": "ev_charging",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "O&J Discovery Tour makes Cebu stop, bringing electrified mobility closer to Cebuano motorists BusinessMirror",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "cc8a07a6f58956735e60",
       "title": "Philippines to auction 6,300 MW of wind, gas power capacity by January - Daily Tribune",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZm5DeEtDRDdjYjNPb2N2LUtvNER3V1ZhYWI5d1dtbUwtNW5mWmt4Y3pSRk84Sll2bFBZNXhOVDV4THo4MjZPSUtJVkx5cldpa1FsclhOd29JcFRqd2ZxaDBGT1J6UTB2LTBJNEZHc2thbUtzQnpESzl1R1FKMXRkVHZxaVhObFZENWd3NnhxQm9fTHBXaDNpZnRlMDFsYjhUbzg3Tg?oc=5",
@@ -2591,6 +2773,20 @@
       "published_at": "2026-11-16T12:54:17+00:00",
       "first_seen_at": "2026-11-22T06:56:34+00:00",
       "summary_excerpt": "Philippines approves solar cell factory from undisclosed investor pv magazine Global",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "aeb1e5ddb2d2ae99d566",
+      "title": "$380M Wilton International Data Center Phase 1 Construction Advances in Teesside Build-Out - Construction Review",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRVBRanhFUUJkcnRqQkFoc0hCWV9jOThMenBCWWt4SjV2Y05EeDJwWjhRREIyZVdoOTlyZXdxWURGWVdQZ09fTkw5RUJuZThPdUxyQkFHa0V0eDBqclE4aWhnZXNGSjNaSWRqaklsT0xSMU05T2wzQXU2ckFsdEJ4VGNHRGRDc21obEdidzdGbTNPNmNuTEhsa3V3SlJYSDYyaUpMZTRaSEFhT1ZtT29RYTQ2eVR6UGJEUnpqSkUwR08xeHRrbkE?oc=5",
+      "publisher": "Construction Review",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-16T08:00:00+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "$380M Wilton International Data Center Phase 1 Construction Advances in Teesside Build-Out Construction Review",
       "review_status": "unverified_discovery"
     },
     {
@@ -3672,6 +3868,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "d69aaeb5f8455d3f14c2",
+      "title": "Can't cook or shower: Indonesians take aim at data centers - GMA Network",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMEo5dWZuT08yQzRfZmNFdVZiekVHYUdlUFYwYVo2WUZuSE1iT2lNNUs1RTBYd1AzcUJmemxIZVE0TWhzRGFyeDROSXlMMXQtMEhzb2s4dWVxWnpKeWxqNjBEbUh0ZHZyR1dKenRhdnctQnlkVHBmczZvQkJkMFBUT0s3bEJLMWpXMnFwNkFNTEoxeXFCM2Jqc1dzdTlqZnV2cFR2THBJdmJBRXJSUDU4MmRsb3lnamNtN0M1MjlB0gHDAUFVX3lxTE41YVFWNlAwWlNucTJYVVBZN0Q1R2hLQlAzRm9TbGFMLWxndFFBNnF0eHNKdHJueU10MUQ4NzgyVXpISlJFU3JFU0FiaUJZODVZcWJQYXA1TEdpYWVhSHljUHRJcE1XT0M0WjdITVdQUTJ5ZjRocURralZ0Rjk2aGVOX1BzT0huNVMtbF8wVy1hUnhRUHFiV05KNkt2ZDBDSC1QdFVSNU1TazV2bE11cTh4Y1k2QUhCYVJTQWtsWFZqdVBQcw?oc=5",
+      "publisher": "GMA Network",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-10T08:00:00+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "Can't cook or shower: Indonesians take aim at data centers GMA Network",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "022a76da3549a84d8b5d",
       "title": "Alabat wind farm begins supplying power to Luzon grid - Malaya Business Insight",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2hIVmdBNkhENGZVc0dCRHpjNl8wODVnMVNYN2xQOUs5RkU2MmhGYzRNNEVMaVdRdFRYLVZ4eUNRSTRzQnZZWDJ3Tl9EbjRXOEdnX1IyZlplbnlFd0lobHYtRWt6ZHF2X25CRnp0MWNxdGJFcTFlOUpYS3ExTWIzek04UTRaTVlTYkNuN2trNk45YVFuNmQ3Ug?oc=5",
@@ -4201,6 +4411,20 @@
       "published_at": "2026-11-05T08:00:00+00:00",
       "first_seen_at": "2026-11-29T10:37:17+00:00",
       "summary_excerpt": "Datacenters were on the ballot. US voters rejected them The Guardian",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "978ddaaac5b7d8573dd6",
+      "title": "Some 40% of US Planned Data Center Capacity Is in States Wanting to Hit Pause - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLWllSzJhdDJkQzRJSGRqb3hTaDJ5SnlFMGhYMDByS3dQRV9BdjR6eXRXSU9Cd2g2UDhlR1A5N2VWNnVkSmtBVzViVGRTdlU1bk90cVNDa3BfVld1aEtyNG5WWUdLYmRMWHhDSklHOUFhZllVcVRCN0NZdnp2NUpyOVF5WnA1Mkd1ZnZlMDFwb3otMldnZV9kdVUteHRBbUlPeHRmWl9DU3NoQUxjQkhwRnR5eDU5dw?oc=5",
+      "publisher": "Bloomberg.com",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "Some 40% of US Planned Data Center Capacity Is in States Wanting to Hit Pause Bloomberg.com",
       "review_status": "unverified_discovery"
     },
     {
@@ -4775,6 +4999,20 @@
       "published_at": "2026-11-02T08:00:00+00:00",
       "first_seen_at": "2026-11-26T11:02:01+00:00",
       "summary_excerpt": "Anong legal basis? NASECORE questions NGCP battery storage system project in Visayas politics.com.ph",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "605bb4e16190cc1c5918",
+      "title": "EXCLUSIVE: Australian outback data centre pulls timeline after regulator stalls - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRjJGUTd3bUUyeU05ZEZISGpKOXdiUWl4OG5yaVg0dTctV0ZEaTl0R2RsTTN3dmREd2hwSUlPVm1QdEFxUGF4UVR0SVpVdGE1Mkp6R3J6cWg2OGtUNjU5dWNhektxRGR1VFlOU2h4MXB3OEdzTTBvNEg0OFBwOVlJYVVqMXNudTVZMTF5ck8tMWVZYi11d2R2d1NrTlNSNFNRMHljcTFXMGpQZ0VGZVNF?oc=5",
+      "publisher": "Reuters",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-02T08:00:00+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "EXCLUSIVE: Australian outback data centre pulls timeline after regulator stalls Reuters",
       "review_status": "unverified_discovery"
     },
     {
@@ -7032,6 +7270,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "415780b29b57e02254df",
+      "title": "New Clark City to serve as AI hub under US-led Pax Silica Initiative - Bases Conversion and Development Authority (BCDA)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZjBtcTB4czJySU11bmJFOTNjdktBNnh6cjRncXo5YTF4aHA3bU1OZEZkS2MzZXlfVDVESXhrOWtWZjc2VVktbEZaZkJBMm41U2NmV0ZhaVZoczRobGtGSHhpTnFHbVdxQl9xSFdlWFhCal9tRUdxLWFUbTN5QW42a2RMenlkRzFUc2lxeXV1TkdHZjhB?oc=5",
+      "publisher": "Bases Conversion and Development Authority (BCDA)",
+      "source_label": "BCDA 基础设施索引",
+      "source_id": "bcda_clark",
+      "source_method": "google_news_search",
+      "category_hint": "ict",
+      "published_at": "2026-04-20T07:00:00+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "New Clark City to serve as AI hub under US-led Pax Silica Initiative Bases Conversion and Development Authority (BCDA)",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "abe18bcf3533173d56db",
       "title": "Turning Digital Access into Opportunity: DICT Rolls Out First Project ACTIVATE Trainings, Advances Trabahong Digital in Alaminos City - Department of Information and Communications Technology (DICT)",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kRGt1VTI3dlZwY2E4YzJTbXhSVUN3TExWWndJWEt0SlAwc2ZrVXZNR1h0eGZwRDEwejN0akRpb1A5M2NKVHk5Q1ZPc1pNRG9aYzEwQQ?oc=5",
@@ -7365,6 +7617,20 @@
       "published_at": "2025-12-22T08:00:00+00:00",
       "first_seen_at": "2026-11-22T06:56:34+00:00",
       "summary_excerpt": "PROCUREMENT OF VARIOUS PLANTS AND CROPS FOR THE AYTA ETHNO BOTANICAL CENTER (AEBC) PROJECT ACTIVITIES UNDER PR0001671 Bases Conversion and Development Authority",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "bab9beb29cb16732140c",
+      "title": "MINDANAO INDICATIVE POWER PROJECTS As of 31 October 2025 - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pdG85QXltWlI5ODhoalJWRkdvcHZ1WFRHbFBGNk5Hc2g0MWJoYVhlaFJ5THU3MHk2ZnItV3FoV0lEaDI5MElwVmE1RjRfVk1qOVFwSE5DenFIc3Mwa1RKUEZsMUtYZHBVLW9iU2lMRFhWbWFTYlNjQm9ZdFBZUUE?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 官方信息索引",
+      "source_id": "doe_energy",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2025-12-20T07:16:39+00:00",
+      "first_seen_at": "2026-11-30T11:49:41+00:00",
+      "summary_excerpt": "MINDANAO INDICATIVE POWER PROJECTS As of 31 October 2025 Department of Energy Philippines",
       "review_status": "unverified_discovery"
     },
     {

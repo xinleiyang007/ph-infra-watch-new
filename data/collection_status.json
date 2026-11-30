@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-11-29T21:49:00+00:00",
+  "generated_at": "2026-11-30T11:49:41+00:00",
   "success_sources": 12,
   "total_sources": 12,
-  "new_leads": 96,
-  "stored_leads": 530,
+  "new_leads": 113,
+  "stored_leads": 549,
   "sources": [
     {
       "source_id": "doe_energy",
       "label": "DOE 官方信息索引",
       "state": "ok",
       "items_seen": 35,
-      "new_items": 1,
-      "checked_at": "2026-11-29T21:49:00+00:00",
+      "new_items": 12,
+      "checked_at": "2026-11-30T11:49:41+00:00",
       "error": "",
-      "elapsed_ms": 315
+      "elapsed_ms": 452
     },
     {
       "source_id": "doe_procurement",
       "label": "DOE 项目及招标索引",
       "state": "ok",
       "items_seen": 35,
-      "new_items": 11,
-      "checked_at": "2026-11-29T21:49:00+00:00",
+      "new_items": 3,
+      "checked_at": "2026-11-30T11:49:41+00:00",
       "error": "",
-      "elapsed_ms": 258
+      "elapsed_ms": 419
     },
     {
       "source_id": "ppp_infrastructure",
       "label": "PPP Center 项目索引",
       "state": "ok",
       "items_seen": 35,
-      "new_items": 29,
-      "checked_at": "2026-11-29T21:49:00+00:00",
+      "new_items": 32,
+      "checked_at": "2026-11-30T11:49:41+00:00",
       "error": "",
-      "elapsed_ms": 396
+      "elapsed_ms": 466
     },
     {
       "source_id": "bcda_clark",
@@ -41,9 +41,9 @@
       "state": "ok",
       "items_seen": 35,
       "new_items": 26,
-      "checked_at": "2026-11-29T21:49:00+00:00",
+      "checked_at": "2026-11-30T11:49:41+00:00",
       "error": "",
-      "elapsed_ms": 361
+      "elapsed_ms": 447
     },
     {
       "source_id": "dict_digital",
@@ -51,9 +51,9 @@
       "state": "ok",
       "items_seen": 35,
       "new_items": 22,
-      "checked_at": "2026-11-29T21:49:00+00:00",
+      "checked_at": "2026-11-30T11:49:41+00:00",
       "error": "",
-      "elapsed_ms": 396
+      "elapsed_ms": 309
     },
     {
       "source_id": "philgeps_procurement",
@@ -61,19 +61,19 @@
       "state": "ok",
       "items_seen": 35,
       "new_items": 1,
-      "checked_at": "2026-11-29T21:49:00+00:00",
+      "checked_at": "2026-11-30T11:49:41+00:00",
       "error": "",
-      "elapsed_ms": 484
+      "elapsed_ms": 464
     },
     {
       "source_id": "solar_ph",
       "label": "菲律宾光伏项目新闻",
       "state": "ok",
-      "items_seen": 35,
-      "new_items": 4,
-      "checked_at": "2026-11-29T21:49:00+00:00",
+      "items_seen": 30,
+      "new_items": 7,
+      "checked_at": "2026-11-30T11:49:41+00:00",
       "error": "",
-      "elapsed_ms": 504
+      "elapsed_ms": 322
     },
     {
       "source_id": "wind_ph",
@@ -81,49 +81,49 @@
       "state": "ok",
       "items_seen": 35,
       "new_items": 0,
-      "checked_at": "2026-11-29T21:49:00+00:00",
+      "checked_at": "2026-11-30T11:49:41+00:00",
       "error": "",
-      "elapsed_ms": 546
+      "elapsed_ms": 385
     },
     {
       "source_id": "bess_ph",
       "label": "菲律宾储能项目新闻",
       "state": "ok",
-      "items_seen": 35,
-      "new_items": 0,
-      "checked_at": "2026-11-29T21:49:00+00:00",
+      "items_seen": 24,
+      "new_items": 3,
+      "checked_at": "2026-11-30T11:49:41+00:00",
       "error": "",
-      "elapsed_ms": 471
+      "elapsed_ms": 319
     },
     {
       "source_id": "ev_ph",
       "label": "菲律宾充电桩新闻",
       "state": "ok",
-      "items_seen": 15,
-      "new_items": 0,
-      "checked_at": "2026-11-29T21:49:00+00:00",
+      "items_seen": 10,
+      "new_items": 1,
+      "checked_at": "2026-11-30T11:49:41+00:00",
       "error": "",
-      "elapsed_ms": 335
+      "elapsed_ms": 363
     },
     {
       "source_id": "datacenter_ph",
       "label": "菲律宾数据中心建设新闻",
       "state": "ok",
-      "items_seen": 35,
-      "new_items": 2,
-      "checked_at": "2026-11-29T21:49:00+00:00",
+      "items_seen": 33,
+      "new_items": 6,
+      "checked_at": "2026-11-30T11:49:41+00:00",
       "error": "",
-      "elapsed_ms": 525
+      "elapsed_ms": 376
     },
     {
       "source_id": "elv_fiber_ph",
       "label": "菲律宾弱电和光纤项目新闻",
       "state": "ok",
-      "items_seen": 3,
+      "items_seen": 4,
       "new_items": 0,
-      "checked_at": "2026-11-29T21:49:00+00:00",
+      "checked_at": "2026-11-30T11:49:41+00:00",
       "error": "",
-      "elapsed_ms": 348
+      "elapsed_ms": 320
     }
   ]
 }
