@@ -1,8 +1,92 @@
 {
   "schema_version": "discovery-leads-1.0",
-  "generated_at": "2026-11-30T11:49:41+00:00",
+  "generated_at": "2026-12-01T04:46:54+00:00",
   "source_note": "RSS feeds and Google News site-restricted discovery indexes; not a complete registry or verified projects. Links may be Google News redirect URLs.",
   "leads": [
+    {
+      "id": "f1218e08d286e7e4dac5",
+      "title": "Philippines Super El Niño: Power barges & storage - Reccessary",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY0hOYXY5TUlPZ2xRa3RPa3pMdVZRdW5vZzBVbFNHeDdaVkJ2QVJBU2Nlc2FiVC1relVSMzJYRkxoTUstT3RDRUhWcVhPNnNIcmR0a3RqM0loVEVRM2dYbEVpRkJhQjllUERTOHRPellEbDVQRUZTVDlwbElxdm5fbzJhazNFcVlBdmc?oc=5",
+      "publisher": "Reccessary",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-12-01T03:14:03+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "Philippines Super El Niño: Power barges & storage Reccessary",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "10e7fbed7db9779cf249",
+      "title": "Actis: Renewables 2.0 heralds shift towards firm power - Infrastructure Investor",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlJ0dFpjTjdpSmtLYnZwZ3VoNllXaG9ORXNkYm5OV212eFdObUxiM3Zra2hKb0ZhelI4UGpyOXlpeTRnWWdneUJadnpNTGdSTi1xcWxIaF90aVZGdTRKY24xZlZkZHlQSTNtQV9WOGdfSzRYTjVCNkhlbzMxODdGODBVTmhJYzFkdHVEMzExdEpvQ0U?oc=5",
+      "publisher": "Infrastructure Investor",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-12-01T02:00:34+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "Actis: Renewables 2.0 heralds shift towards firm power Infrastructure Investor",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "1f6d0a069cea1d8417d9",
+      "title": "Project Airbag: A case study in PH’s energy challenges - The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLTZBaHNsNUlwTHFnTThtOVRpX05RbUhfOWdtQ1NYVlNHdEVkVnFjcV9IcDdiSUdjNmlIUldLQTJqeGtnWlVTNlAtb1JOdERmaFowNGRId01ZUk1oS2liT3RubzZFZUFQTXhCWVVRaGs2eTQ3RGlIZGxKaFlTeXNOcnVRa2NHZnRfLV9LVzB2MWoweGxjVXR5LUFLQUcyOGFHU25yM0hoT3VoNDcwX0psTmdnUkhqZ9IBuwFBVV95cUxQemQzZURuTDJfeENzUHpMTkE3NEtMR2FfR2JKNzJLN1J3ZEFBYVBJakhianQ1UUFVRGF2Rk05RGtGanJVMWV5XzBNOU94TFhreDRvX3NibVpOTVQ1Q185aUdEMTMycTNQQXB4bWFNa1pITm43VHpFeGh4WkNFTVRtVUhBb19OSWI0bU85ZC1nakk2bUpKbHdsbDZscmw1RF83am5NYWxLWmRfeWxJbkl2cnF6TXFIdFNjSmpj?oc=5",
+      "publisher": "The Manila Times",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-11-30T16:05:00+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "Project Airbag: A case study in PH’s energy challenges The Manila Times",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "3df5f181d49179f3251e",
+      "title": "PPA to build P2.3 billion offshore wind farm in Camarines Norte - Philstar.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzNQZGdZaVNwazJzdDJyZy1Mb1RDdzh5bTd4d2F5S215S0tlcG15NEpvVlgxRnJTemkzU1U3R0pIOFJaTUJ1VmJBTGY2M1NKN1lzUWhUZHd0aGpEWkZ0SUNaYjNHZ0s5NzZIemhTMWVIc1JZMGpUak1YcXgzTWV4UFVNNjNuMTY5X3RySzlfc3hOVjR6VWt5YUxZakJqTUdnaW1MU0hzcjBYbUV2RUlxVmFldGHSAbQBQVVfeXFMTUszUGRnWWlTcGsyc3QycmctTG9UQ3c4eW03eHdheUtteUtLZXBteTRKb1ZYMUZyU3ppM1NVN0dKSDhSWk1CdVZiQUxmNjNTSjdZc1FoVGR3dGhqRFpGdElDWmIzR2dLOTc2SHpoUzFlSHNSWTBqVGpNWHF4M01leFBVTTYzbjE2OV90cks5X3N4TlY0elVreWFMWWpCak1HZ2ltTFNIc3IwWG1FdkVJcVZhZXRh?oc=5",
+      "publisher": "Philstar.com",
+      "source_label": "菲律宾风电项目新闻",
+      "source_id": "wind_ph",
+      "source_method": "google_news_search",
+      "category_hint": "wind",
+      "published_at": "2026-11-30T16:00:00+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "PPA to build P2.3 billion offshore wind farm in Camarines Norte Philstar.com",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "375a9f73cf296d9e17fd",
+      "title": "VinEnergo breaks ground on a 126 MWp solar project in the Philippines - energynews.pro",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYXY4dFpjY3FGSjZyR0pvYmdydG9SdVI0OXp6VzdZRzBNNVpFZDBfWFpOMm82am9kLTFkaW5QakM3RGtlRkh5RjhhcTlsX3dNZ0RpMkdhWTFBTXJQZ1hlb0FMSXpFWTE3eWJMZkIwZ3hicFR5aW5jM1VGZHhRUzRZMjBORGpYaGk3amU3c1pVbGFldDYybzBZNFdBcw?oc=5",
+      "publisher": "energynews.pro",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-30T13:35:35+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "VinEnergo breaks ground on a 126 MWp solar project in the Philippines energynews.pro",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "3f4363db26c44fba9586",
+      "title": "Why the Philippines is betting on Chinese wind power amid security concerns - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWNfVkxlRmpkOFVybUF0Z1hkTW5GZW9yeGFvUVhMaDVnY2FldHNCdVphRmZGazE4bTlBZmtBb29UaDE1ZXFNdmwyOHVkOHRVeHdpZEZPRERNYnlPUDUwSkhzcXdybmdScDY2TnRtRWdpZ2IyMGgwemE0MGU3ZndWdzdKTkVtak81T1lVdGZmTFkyanh5RFQyS0lSQTY2NF83WXgyOURLdjhBVmlPWXc4c0pCODl1cnNXWWFMT0JsSdIBvwFBVV95cUxNYjdlVzFiQ0RINTFjcmp6UjQ4cnpEamlqOG5BQnE3TEw4U0RsYmdEUUpxc2s4SXd3M2R0aXlIeVQ0U0VfeGNrdzRJWlNvZHZSbGItbEs2RVB2bURaT0Fxcy1fMTZacEpaS3VjMmk2SW1GSlRKMFVIQlpxNEdWSXg3NFBGMnU5VWIyODlMbjlaRTJPMXlEUHRUUzJOSng2cWJvZ1NDTnljUEx3UkdiYVBSMFRGMWNMMmhwLVN5ZlZkRQ?oc=5",
+      "publisher": "South China Morning Post",
+      "source_label": "菲律宾风电项目新闻",
+      "source_id": "wind_ph",
+      "source_method": "google_news_search",
+      "category_hint": "wind",
+      "published_at": "2026-11-30T12:31:36+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "Why the Philippines is betting on Chinese wind power amid security concerns South China Morning Post",
+      "review_status": "unverified_discovery"
+    },
     {
       "id": "f80f4655493cb4178b16",
       "title": "EXECUTIVE Secretary Ralph Recto said on Sunday, November 29, 2026, that President Ferdinand Marcos Jr. has ordered efforts to make rooftop solar power more accessible to Filipino households amid rising living costs. FULL STORY: https://www.sunstar.com.ph/manil",
@@ -15,6 +99,20 @@
       "published_at": "2026-11-30T11:45:21+00:00",
       "first_seen_at": "2026-11-30T11:49:41+00:00",
       "summary_excerpt": "EXECUTIVE Secretary Ralph Recto said on Sunday, November 29, 2026, that President Ferdinand Marcos Jr. has ordered efforts to make rooftop solar power more accessible to Filipino households amid rising living costs. FULL STORY: https://www.sunstar.com.ph/manila/marcos-orders-push-for-affordable-rooftop-solar-financing-",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "b77704bfe3818008e16a",
+      "title": "EXECUTIVE Secretary Ralph Recto said on Sunday, November 29, 2026, that President Ferdinand Marcos Jr. has ordered efforts to make rooftop solar power more accessible to Filipino households amid rising living costs. FULL STORY: https://www.sunstar.c - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaFBkcjJuYmxhRkZuM25LWXJTRW9DWlp6ZGlaS2czalpLR25pYlZmZzRiR0xYbXdnTGUtVWFSY3ZCMWZ3RWd2ZWZ1ZVBDY2t6eXVwY0JicHNTd1hzNjN3NEpEemVNcjdyWjNHZFJjNUdDM0VJQ0g1UE5WRGV0VUVJemM3UzJVS3oxMXBIdGFNZEdfMzZoejNub2tPbFhYV3NxV0N1Zno5allURGxvazY1VVFkS3Q3RE5CcS10c1FfbmhEWl9WNVpZSDBxYUlwNWRqWkJrMDd6WE5aUVZBMFA4?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-30T11:45:21+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "EXECUTIVE Secretary Ralph Recto said on Sunday, November 29, 2026, that President Ferdinand Marcos Jr. has ordered efforts to make rooftop solar power more accessible to Filipino households amid rising living costs. FULL STORY: https://www.sunstar.c Facebook",
       "review_status": "unverified_discovery"
     },
     {
@@ -141,6 +239,20 @@
       "published_at": "2026-11-30T04:36:58+00:00",
       "first_seen_at": "2026-11-30T11:49:41+00:00",
       "summary_excerpt": "Marcos orders push for cheaper rooftop solar financing to ease power bills jiji press",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "37fcac481ecdb0cecf13",
+      "title": "VinEnergo breaks ground on 126 MWp solar project in Philippines - Vietnam Investment Review - VIR",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM1pVQ1dvWG90bEc3TGNTLXlQYllYYW1aYm52NFVhQ096N1JyZUhHdFBvbVdKbndNUTdTa3dIRjRrT3lJdnp6OVpRSUU5bENoX1h2TnI3WWwySGcyLVhrX1dFTWg4SW50WFdqdXo3c0tFdnNlNUNMRFVCVGRnNl9xckZaalcxeHdqQVBVemJINFo0MlpEMXo4cHZR?oc=5",
+      "publisher": "Vietnam Investment Review - VIR",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-30T03:55:43+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "VinEnergo breaks ground on 126 MWp solar project in Philippines Vietnam Investment Review - VIR",
       "review_status": "unverified_discovery"
     },
     {
@@ -295,6 +407,20 @@
       "published_at": "2026-11-29T00:34:55+00:00",
       "first_seen_at": "2026-11-29T10:37:17+00:00",
       "summary_excerpt": "Magat BESS Ruling Sets Connection-Asset Rules Microgrid Media",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "bed7903abd94bd729632",
+      "title": "How Israel is fast-tracking data centres in bid to become ‘AI superpower’ - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXVnQS1aRXA2Q3dIa3IxTDJPeDBBQkZKZmlzdGxKMnU2bWpFdjllYnprbGM5ZWhDeHpGckhuVTE5Q2VPaTJha2ZCNkJ4aGYwYnE5U0ZTMWNyT250THF6anFFYWszU3dEeVdlbF9PeUZMM0JSc3ZWZDNYaFIwbGd6VWgtZW5IcmxIc0x6SExrTzlsWmxieVZoS202eU5RWUljR3FNdGZ1Vjk4UFpkWHJ5c0VwY9IBuAFBVV95cUxQVUIxemc0QzJUS3FqX0NGVDg0OHF3Z0QzNE1qTVdMQlVRQnhzM0lwd0M0OUp1NWMzVHh4aVFONElMVy1KMnpHUDFvUERJWmprYk4wX3lUR21GbDVOdkcyUzlDeTFtZFBpUkFNM2VRRkRhNnJCbDM1dHV1dGV4SkNzVlVFZ1l5UmRFemJuR2JwTDN0d255Qng2Yll0SkFVSnZCQzFCbVg1dWdjQjVCMTlIRXdUM29GVndW?oc=5",
+      "publisher": "Al Jazeera",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-28T07:26:51+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "How Israel is fast-tracking data centres in bid to become ‘AI superpower’ Al Jazeera",
       "review_status": "unverified_discovery"
     },
     {
@@ -771,6 +897,20 @@
       "published_at": "2026-11-26T12:30:22+00:00",
       "first_seen_at": "2026-11-26T23:04:03+00:00",
       "summary_excerpt": "Philippines Expands Government Solarization Programme As 38 LGUs Commit To Clean Energy Adoption SolarQuarter",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "de04637d3987d123d55b",
+      "title": "OMODA & JAECOO Philippines, PSR strengthen EV charging access through DC fast-charging partnership - BusinessMirror",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM2xZaXk2NFdtaTRXU250LXhUQWlmd1Q5UE1udjAyTHJyVHdjVHBDRG1hcDhOVFk0dklGR3BHWlB0VlV1Rzd3a2Mxdm96U1JSc1RFcmtvRHNDaF92UVhhUnJ5b2xCSWVkRFVsUXVMTFRDdGtOT3Voa2RxQ3lDNDRpS0RhS0R4TC1tT2RrNFBMOWViTmV0cWE4UGkwcmxkakFkczRoN2N1UnBTNTFPNHdFdU4yTlVwRFFlNDZlRk5PcVJyLUZVRGdNSHlvWjhFSnlRSnVN?oc=5",
+      "publisher": "BusinessMirror",
+      "source_label": "菲律宾充电桩新闻",
+      "source_id": "ev_ph",
+      "source_method": "google_news_search",
+      "category_hint": "ev_charging",
+      "published_at": "2026-11-26T12:20:00+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "OMODA & JAECOO Philippines, PSR strengthen EV charging access through DC fast-charging partnership BusinessMirror",
       "review_status": "unverified_discovery"
     },
     {
@@ -1614,6 +1754,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "9c139e2bf69662085c19",
+      "title": "iSON eyes solar power project in Marinduque - Daily Tribune",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMFpieFJSS2pjUkhQZm1zYTNld3FjcWFxQVhfOEN0TEFpVG5FZU8zUkJ6bjJnMGJuWl9BUkItU19LRWh5SkM4TlRodjJzclRtck5GWF9WVzc1NHFsUzB6Q0RYZkU5UG5JMndSNjc4SnJtQ2Y3MFhxZkdkM1NjdHZEbF9ybw?oc=5",
+      "publisher": "Daily Tribune",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-24T02:47:27+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "iSON eyes solar power project in Marinduque Daily Tribune",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "5b6a63e7d875d37a4977",
       "title": "Court freezes bank accounts and properties of Rep. Leandro Leviste in money laundering probe - The Global Filipino Magazine",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU0NTWDNtaExzNVdGZWE0ajVYN3hnd2xMSk9zMnhpX2dUbG5RTGZ6bkpSSkNWVlNHX2N0Rm5FV2tqUFUyRzREdXhweUI5UGlUTklfZnF3Y05iYV9fOXp2TnF3akxXbk5qX3dJLUh3V3N1QnAzRTVfd0NnU2kyQWI4ZTdFbTU3ZHJwbTVPZlJsNU92VnpGel9fcm01SWlqbHRfMXNSQTNERDV6NUpRdG9NX1NwT0R0eEp1elpqUTdzNUVEY1ZZaDFlSHhn?oc=5",
@@ -1765,6 +1919,20 @@
       "published_at": "2026-11-23T08:34:33+00:00",
       "first_seen_at": "2026-11-23T10:53:50+00:00",
       "summary_excerpt": "Philippines, Chinese firm plan to build windmills at sea Manila Bulletin",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "255e8255bc19dde3d239",
+      "title": "U.S. backs 2-km Cagayan-Davao underwater cable plan for data center prospects - radar.ph",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWp4N2FmTVlrMzF4Q2xnX3VER3ltdmMwUXI1THVmdTAzZzh5Qmw3T2h0ajI5T0FTYmV2STM0RDBaaTFVdFdIeWNMaW1oMGpLakpwZWZ6YTVuMGFJXzNMeVRxMFJlalJuTFJSdzhYQkZ4LTVoWDBZMXZ3OTRtdFV4N0U5clg2SFc1emdLajNldFZWWlRvRDRJTjl3?oc=5",
+      "publisher": "radar.ph",
+      "source_label": "菲律宾弱电和光纤项目新闻",
+      "source_id": "elv_fiber_ph",
+      "source_method": "google_news_search",
+      "category_hint": "structured_cabling",
+      "published_at": "2026-11-23T08:27:41+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "U.S. backs 2-km Cagayan-Davao underwater cable plan for data center prospects radar.ph",
       "review_status": "unverified_discovery"
     },
     {
@@ -2255,6 +2423,34 @@
       "published_at": "2026-11-20T08:00:00+00:00",
       "first_seen_at": "2026-11-30T11:49:41+00:00",
       "summary_excerpt": "O&J Discovery Tour makes Cebu stop, bringing electrified mobility closer to Cebuano motorists BusinessMirror",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "09f577b0783773e2b186",
+      "title": "President Ferdinand Ferdinand R. Marcos jr. meets Ming Yang Smart Energy Group chair Zhang Chuanwei on the sidelines of the 33rd APEC Economic Leaders’ Meeting in Shenzhen, China on Friday (Nov 20, 2026). They discussed planned investments, wind energy and the",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONllvWGhQaFRGRmx2Unlhb0pxbkN1Vno4XzE0WDJ5OW1teEF3aG45b1ZCbV9kUEtYcGNBXzRfU3hGR1N4WElUVF9BV0NhZDRIeC1reEw1ME1CSVRTNURNQnZ1cDJiVFlSaHloeThlNlJ2eXpjY1RiaXNINDRtNk84UUVDWDFNNHRESWF2QjVQSFpSODZ2VmFSS3hLcFVhVVpfbGNzcFQ1M3BCNmpmcWQ0SGVEV1VyN05ia3d5djVYblY2QjN4Mi1hNV91dFVVSVBwbEQ3cg?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾风电项目新闻",
+      "source_id": "wind_ph",
+      "source_method": "google_news_search",
+      "category_hint": "wind",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "President Ferdinand Ferdinand R. Marcos jr. meets Ming Yang Smart Energy Group chair Zhang Chuanwei on the sidelines of the 33rd APEC Economic Leaders’ Meeting in Shenzhen, China on Friday (Nov 20, 2026). They discussed planned investments, wind energy and the proposed establishment of an Operation and Maintenance cent",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "7cc2327114ee7ffa3859",
+      "title": "LOOK: President Ferdinand “Bongbong” Marcos Jr. met with Ming Yang Smart Energy Group Chairman Zhang Chuanwei and company executives during the sidelines of the 33rd APEC Economic Leaders’ Meeting in Shenzhen, China. The leaders discussed the company’s planned",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSWF2WmkzQjJhS3FWeUtZSEJmcV9zZFdXZHRraERmTngxMk81QXhtT0J4SHp5YzVzeU9EdjFwUUlNUDRUZVQyNkNQdE5fWV9EZ3V2VElkYW5oUnYwNHZoYWFBMWVGM3pBYWZNdGEwTEtMSUcwUzNWZ05hYWxVZWZ2S21NRUxWUlN5RUZBNnJ3RXJJQTdSUktyQ3RSbWMzbVpaa0RabmZRZnpub21lT19QUUJFQWltZXJVcFJXNFFOZHdWUjBWbXZGeVdUeGUxbW5xQ1kw?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾风电项目新闻",
+      "source_id": "wind_ph",
+      "source_method": "google_news_search",
+      "category_hint": "wind",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "LOOK: President Ferdinand “Bongbong” Marcos Jr. met with Ming Yang Smart Energy Group Chairman Zhang Chuanwei and company executives during the sidelines of the 33rd APEC Economic Leaders’ Meeting in Shenzhen, China. The leaders discussed the company’s planned investments in the Philippines’ offshore wind energy indust",
       "review_status": "unverified_discovery"
     },
     {
@@ -3532,6 +3728,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "f1b5c8ae3f3ff605935c",
+      "title": "Transportation Electrification in Tennessee - TN.gov",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY0RIb0tOVV9PSmhINDZmazd5QThFWWwxVFZwR1BnaVkxRmEwbGVxSnRXczVRdkZuVmdLMWV0UTRyMXpyTG05aUZ2dVdiYWM0MWxxTzlLUmV0dTNMWGp0NS1RMkN6Vk1qUzBfOUlrQUhtQUxMbEIxNlRZb0tXOXg3Z3hEc3BqTjFoQUtjbHU0eUxlbkJuWmcza1BuWktHMkc1aWw3bG1nTjFJWE5QUEZuVW45TEpiWUk2YWZpNHZUUm15UzZ1TkwxMlBPUGR4UktXY0pFUEo3ZkxhdHlHZC1PNnoxRGlFZ0V5TklIamdOR01udw?oc=5",
+      "publisher": "TN.gov",
+      "source_label": "菲律宾充电桩新闻",
+      "source_id": "ev_ph",
+      "source_method": "google_news_search",
+      "category_hint": "ev_charging",
+      "published_at": "2026-11-11T01:24:38+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "Transportation Electrification in Tennessee TN.gov",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "658d5b868143a742ae73",
       "title": "Chinese firm to partner in offshore wind projects - The Manila Times",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcG9ieTk2czVKUUxMRC1PcEdndXVvelR5clRNejdqbzc1bmgzLV9Pc2lVZFJybUtQQ1RIWEZYWktNT0JQYWYtRzRvcUNBRDJXbElHVl84ZnhocHlzX0RzVU8yZFdQNGE4NWZCZ3ZzanpXMl9TUHFJU0pKWTJSNHNZZzl2WkNfOW14SHdHSFJKQzhqVHdlUTRJRnc3cFJNMVl5VnNzZElJVDRaRE5iSkNuVzZ2ZnZtOEZ2SkHSAb8BQVVfeXFMUFBoa2ZqVmZsbEozd0lDMnd1eWFnUDgtRnVkd0xxZmFIRWlMYU1ZeDZhQ3pNQjlsczdtZmlnYUJyZVVrVnphNlJVUUVQMUhVV0RxaEZaRkM3WjFRVGFGaEtOT18wSnFEWVJmd1QxbVZmSTVBVUdmbzFVV1labUpucUxMUU1sY2xWMnVmUWg3UFl5WV9wc0ZYcEduMHlaMktIWlM0MFB5cU9ZcFNRQlVBWDZZTjBfWEw3RHIwa0Z1X0E?oc=5",
@@ -4330,6 +4540,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "7a374c2f9c05542a9cba",
+      "title": "Video. Switzerland: Giant banner targets Big Tech outside data centre site - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHJHUlU2dVJ0ZHZGY2V5Mi1GeDBqVDlRMmNCT2ZGTmxTNmN2OVNLNDFReWI1c3hCcDIxc0Q4ak1rdnppeFQ5MFN1emhwSjJRZmJnQnVXV3BpSTB4MUJjeVBNRzN1S1NhM1J5T1h5SkRJbDBlQndhbFNpeWJGYzJWNjNfZnlaeGlVaDM5elFDLW1vMUFSSTNEWXF2cWVqbC1Vc2k1YVh5VHYtU09a?oc=5",
+      "publisher": "Euronews.com",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "Video. Switzerland: Giant banner targets Big Tech outside data centre site Euronews.com",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "80eff236d3166aa5b3b9",
       "title": "Chinese Top DC Charging Station Producer Reshapes Global EV Infrastructure Leadership - EIN News",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVJhR3N4YXQ1YjgtNVdhbUNlMHhqYXlROVJuMmNaV0NKeDhkNGdjUl9xYkFhY3dPbDI4eG51N2MyTGpLTFdwa0RwVmtxUTNaM245OTFwTWtVR1BzU2d1ZmZNenQ4Zmo2b0ZPaWZhd3UzUEdQZDRCN3pYQzJZbjRybUtxN1A2U28ySW5tNVBqZTM4T29SSTB1MVF1MW0taGhKZDgtNHg3Z19Ra19wekhpeTJWWlpBVFFIVWNSUl9OT20xZnp6a2c?oc=5",
@@ -4425,6 +4649,20 @@
       "published_at": "2026-11-05T08:00:00+00:00",
       "first_seen_at": "2026-11-30T11:49:41+00:00",
       "summary_excerpt": "Some 40% of US Planned Data Center Capacity Is in States Wanting to Hit Pause Bloomberg.com",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "890156a0ba30968904c3",
+      "title": "Some 40% of US Planned Data Center Capacity Is in States Wanting to Hit Pause - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLWllSzJhdDJkQzRJSGRqb3hTaDJ5SnlFMGhYMDByS3dQRV9BdjR6eXRXSU9Cd2g2UDhlR1A5N2VWNnVkSmtBVzViVGRTdlU1bk90cVNDa3BfVld1aEtyNG5WWUdLYmRMWHhDSklHOUFhZllVcVRCN0NZdnp2NUpyOVF5WnA1Mkd1ZnZlMDFwb3otMldnZV9kdVUteHRBbUlPeHRmWl9DU3NoQUxjQkhwRnR5eDU5dw?oc=5",
+      "publisher": "Bloomberg",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "Some 40% of US Planned Data Center Capacity Is in States Wanting to Hit Pause Bloomberg",
       "review_status": "unverified_discovery"
     },
     {
@@ -6458,6 +6696,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "f82a616eba5ae41dda73",
+      "title": "NCR Pump Prices - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObmpxZG1BNUlySnlpamF2MFpFT2dGYnZEWWxhbVZFQjBJN1hXQVlSVkFZYWltcnAtWVk0UGpLSjhJUmZNMjRsRDFNVXU0MFd5Q2s1eF95VHFUeVJ1cTN5WXhZUUY2cEZ5UV9IRUxJNGNVTzFuMmlwNU1wVU1JNjFMTi1IakE2WXBwTHc?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 官方信息索引",
+      "source_id": "doe_energy",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-08-24T07:00:00+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "NCR Pump Prices Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "3b2a935a24dde45e90ba",
       "title": "Pre-Bid - Department of Energy Philippines",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fVHR6Zzg3cUNmTjgzQnM1cTJVYnJJTEg1cGhBSVhuanhELUs5M2JNVWkxU3pnSUZnOVZadmFVNG5yYWRZbVhDOXlkZWRVcGFYZ3dBLXFTbFdNMkxidEJhczZCc2lzaEVTMlhn?oc=5",
@@ -7368,6 +7620,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "935687770ca3d26beb56",
+      "title": "BCDA, DBP-DCI advance digital financial systems for Camp John Hay, New Clark City and other BCDA properties - Bases Conversion and Development Authority (BCDA)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUxPR0JGdzlzS3V6XzBvbFJQaHpMSjloM1lRZjU2OXZJb1RjUHNVVzU0dUxqYkFzaUZTQl9Fb0RwRVJXMVNjaW1CSWxKNzV1bnZyVFhFTGtRa0FDblduUEprQ1B4eHd3VkFJbVhjMXBISDBLVHdfNVRUNk15SlRId3NIYjhiMngwdnFLS09LV1hMc0JibUFsNFNOU3Q2R1RmdGxHSWhna3Y4bnhyS3ZqNmFkam0?oc=5",
+      "publisher": "Bases Conversion and Development Authority (BCDA)",
+      "source_label": "BCDA 基础设施索引",
+      "source_id": "bcda_clark",
+      "source_method": "google_news_search",
+      "category_hint": "ict",
+      "published_at": "2026-03-09T07:00:00+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "BCDA, DBP-DCI advance digital financial systems for Camp John Hay, New Clark City and other BCDA properties Bases Conversion and Development Authority (BCDA)",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "f0c929e1cccb81da0013",
       "title": "BIDS AND AWARDS COMMITTEE Bid Bulletin No. 1 for 3rd Public Bidding for CY 2026 1. (Re-Bidding) DOE CY2026 LINK 2 INTERNET ACCESS SERVICES Item No. Original 2nd PB - Department of Energy Philippines",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmI4OTI1UWh1R193UTZSS1B4QXZwbGE4WTg1c0NVTjJYSWNJOUlzUDk3OG10RnBaR0M5SGU5Z3ROQlBKTUpLRUhXU0I4cmw4bkhkMWJFaE5PY2hRcmJ2b0wwWWFZODRCVzlNSnljY3hld0VERFF3elVzaHlQdDIwRjJkSQ?oc=5",
@@ -7393,6 +7659,20 @@
       "published_at": "2026-02-23T08:00:00+00:00",
       "first_seen_at": "2026-11-22T06:56:34+00:00",
       "summary_excerpt": "P4B WTE facility in New Clark City gains DENR support Bases Conversion and Development Authority",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "419f88c7250dbadf35dc",
+      "title": "P4B WTE facility in New Clark City gains DENR support - Bases Conversion and Development Authority (BCDA)",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSXhvQldtV2xaTEpGNF96R3Y4aDNzdDd5b0dLSHE3TkxOeU1jaFZONTRldlBubTZNUEZzMndDSG1fWnZFaExDRkc3QkRrRXhDcldWQ2NoSjQ3Y0FxNkV2WndhWG9mYTRjV1dMUWlsWlM4ZGNJaGJ3VGVLSWJqc3BYUUZEd2Y?oc=5",
+      "publisher": "Bases Conversion and Development Authority (BCDA)",
+      "source_label": "BCDA 基础设施索引",
+      "source_id": "bcda_clark",
+      "source_method": "google_news_search",
+      "category_hint": "ict",
+      "published_at": "2026-02-23T08:00:00+00:00",
+      "first_seen_at": "2026-12-01T04:46:54+00:00",
+      "summary_excerpt": "P4B WTE facility in New Clark City gains DENR support Bases Conversion and Development Authority (BCDA)",
       "review_status": "unverified_discovery"
     },
     {
