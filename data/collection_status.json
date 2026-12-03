@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-02T12:31:41+00:00",
-  "success_sources": 11,
+  "generated_at": "2026-12-03T16:41:10+00:00",
+  "success_sources": 12,
   "total_sources": 12,
-  "new_leads": 112,
-  "stored_leads": 595,
+  "new_leads": 123,
+  "stored_leads": 626,
   "sources": [
     {
       "source_id": "doe_energy",
       "label": "DOE 官方信息索引",
       "state": "ok",
       "items_seen": 35,
-      "new_items": 3,
-      "checked_at": "2026-12-02T12:31:41+00:00",
+      "new_items": 12,
+      "checked_at": "2026-12-03T16:41:10+00:00",
       "error": "",
-      "elapsed_ms": 310
+      "elapsed_ms": 507
     },
     {
       "source_id": "doe_procurement",
       "label": "DOE 项目及招标索引",
       "state": "ok",
       "items_seen": 35,
-      "new_items": 8,
-      "checked_at": "2026-12-02T12:31:41+00:00",
+      "new_items": 5,
+      "checked_at": "2026-12-03T16:41:10+00:00",
       "error": "",
-      "elapsed_ms": 507
+      "elapsed_ms": 429
     },
     {
       "source_id": "ppp_infrastructure",
@@ -31,29 +31,29 @@
       "state": "ok",
       "items_seen": 35,
       "new_items": 33,
-      "checked_at": "2026-12-02T12:31:41+00:00",
+      "checked_at": "2026-12-03T16:41:10+00:00",
       "error": "",
-      "elapsed_ms": 536
+      "elapsed_ms": 480
     },
     {
       "source_id": "bcda_clark",
       "label": "BCDA 基础设施索引",
       "state": "ok",
       "items_seen": 35,
-      "new_items": 24,
-      "checked_at": "2026-12-02T12:31:41+00:00",
+      "new_items": 25,
+      "checked_at": "2026-12-03T16:41:10+00:00",
       "error": "",
-      "elapsed_ms": 331
+      "elapsed_ms": 276
     },
     {
       "source_id": "dict_digital",
       "label": "DICT 数字工程索引",
       "state": "ok",
       "items_seen": 35,
-      "new_items": 20,
-      "checked_at": "2026-12-02T12:31:41+00:00",
+      "new_items": 19,
+      "checked_at": "2026-12-03T16:41:10+00:00",
       "error": "",
-      "elapsed_ms": 483
+      "elapsed_ms": 482
     },
     {
       "source_id": "philgeps_procurement",
@@ -61,69 +61,69 @@
       "state": "ok",
       "items_seen": 35,
       "new_items": 0,
-      "checked_at": "2026-12-02T12:31:41+00:00",
+      "checked_at": "2026-12-03T16:41:10+00:00",
       "error": "",
-      "elapsed_ms": 475
+      "elapsed_ms": 553
     },
     {
       "source_id": "solar_ph",
       "label": "菲律宾光伏项目新闻",
       "state": "ok",
-      "items_seen": 31,
-      "new_items": 5,
-      "checked_at": "2026-12-02T12:31:41+00:00",
+      "items_seen": 19,
+      "new_items": 3,
+      "checked_at": "2026-12-03T16:41:10+00:00",
       "error": "",
-      "elapsed_ms": 392
+      "elapsed_ms": 320
     },
     {
       "source_id": "wind_ph",
       "label": "菲律宾风电项目新闻",
-      "state": "error",
-      "items_seen": 0,
-      "new_items": 0,
-      "checked_at": "2026-12-02T12:31:41+00:00",
-      "error": "HTTP Error 429: Too Many Requests",
-      "elapsed_ms": 228
+      "state": "ok",
+      "items_seen": 35,
+      "new_items": 8,
+      "checked_at": "2026-12-03T16:41:10+00:00",
+      "error": "",
+      "elapsed_ms": 506
     },
     {
       "source_id": "bess_ph",
       "label": "菲律宾储能项目新闻",
       "state": "ok",
       "items_seen": 35,
-      "new_items": 5,
-      "checked_at": "2026-12-02T12:31:41+00:00",
+      "new_items": 7,
+      "checked_at": "2026-12-03T16:41:10+00:00",
       "error": "",
-      "elapsed_ms": 418
+      "elapsed_ms": 484
     },
     {
       "source_id": "ev_ph",
       "label": "菲律宾充电桩新闻",
       "state": "ok",
       "items_seen": 13,
-      "new_items": 3,
-      "checked_at": "2026-12-02T12:31:41+00:00",
+      "new_items": 1,
+      "checked_at": "2026-12-03T16:41:10+00:00",
       "error": "",
-      "elapsed_ms": 390
+      "elapsed_ms": 343
     },
     {
       "source_id": "datacenter_ph",
       "label": "菲律宾数据中心建设新闻",
       "state": "ok",
       "items_seen": 35,
-      "new_items": 11,
-      "checked_at": "2026-12-02T12:31:41+00:00",
+      "new_items": 10,
+      "checked_at": "2026-12-03T16:41:10+00:00",
       "error": "",
-      "elapsed_ms": 383
+      "elapsed_ms": 521
     },
     {
       "source_id": "elv_fiber_ph",
       "label": "菲律宾弱电和光纤项目新闻",
       "state": "ok",
-      "items_seen": 4,
+      "items_seen": 3,
       "new_items": 0,
-      "checked_at": "2026-12-02T12:31:41+00:00",
+      "checked_at": "2026-12-03T16:41:10+00:00",
       "error": "",
-      "elapsed_ms": 264
+      "elapsed_ms": 270
     }
   ]
 }
