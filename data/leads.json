@@ -1,8 +1,176 @@
 {
   "schema_version": "discovery-leads-1.0",
-  "generated_at": "2026-12-03T16:41:10+00:00",
+  "generated_at": "2026-12-04T13:42:48+00:00",
   "source_note": "RSS feeds and Google News site-restricted discovery indexes; not a complete registry or verified projects. Links may be Google News redirect URLs.",
   "leads": [
+    {
+      "id": "8d00752d3466e8bafb55",
+      "title": "Philippines Begins Building Its First Offshore Wind Port In Camarines Norte - Marine Insight",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53QU1JTzFWSXhvN0NxRndVNGNteDJWd2NCN3VScVRLR0dWa0M3TVBja3VhQWhqQ29FQXozZjZINnF0SkJvMUxNZkxHakRlSE02S3JVckRlNTBoNnVpeE1HZlU4bDBGX0dtMmNPaVF0T1VzWndjQUxlNnFvdw?oc=5",
+      "publisher": "Marine Insight",
+      "source_label": "菲律宾风电项目新闻",
+      "source_id": "wind_ph",
+      "source_method": "google_news_search",
+      "category_hint": "wind",
+      "published_at": "2026-12-04T12:32:38+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Philippines Begins Building Its First Offshore Wind Port In Camarines Norte Marine Insight",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "c0e6a377ae529b47626b",
+      "title": "NGCP plans battery project ahead of 2027 El Niño - Mindanao Gold Star Daily",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMV9PTnBWT3dtQ3BkOXg3SHU0RlI3ZTBFdkxyY09PcW1hcm9IOG1tT21seWNCNW1RZmw5ZFFZUW5UbjFFanNZRENsdnJ2eS1PTlpWT0hUMjNJMTVLVjdSTmVkZjllcmlRMUVfbmtKSDdHenJDdjNRQVNBNFRKSm5BSmRLTERGdXJjMkE?oc=5",
+      "publisher": "Mindanao Gold Star Daily",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-12-04T09:11:03+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "NGCP plans battery project ahead of 2027 El Niño Mindanao Gold Star Daily",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "f99680be9c3c2f10eb07",
+      "title": "Call for Comments on the Draft Department Circular DC2026-08-0017 - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQb1ZWdzJxMko5LS1TeG9kX0NnRGxtb3hzVUxXV1JrRE5VT0JoSmlFOEJRVlN0RmJjd1F4V2JXbUFjZ0J2OEdBVGdUSjRFdTVrUElwU19ac2g3OWVROWRtZEJFSl9VT1JsbzQwZ2x0dUtTQkg1ZUpudFFCRjJDNmRjOVpyREpfdm5xeGJZZ3BtekhkLW81MkZjWUV2WUdqWUFRWldxbE03SXMxWTdLYmxMZm1JOGcyT0JUWlE4MEhaTTFDZVhCVG9GVTJPUVlUZVBZS2h5SV85T1EtVHFZV3lNTFk4cTVMU21fNS1VRVI0M2JNTEdKQ0VZa3JCZ3AyTEFwWmliN2tiVE43OG5TY01hQ05QelhIby1lZGM4bjFOVU1ZLTVldWpjeVRkUU5BNzQx?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 官方信息索引",
+      "source_id": "doe_energy",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-12-04T08:34:14+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Call for Comments on the Draft Department Circular DC2026-08-0017 Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "8cd15e2c700c9f3a09b6",
+      "title": "Call for Comments and Notice for Public Consultation on Draft DC - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeERTQlJNcFNjSHBPODhVVzNDWnljNXdVX3pPaHlHUnFzLXZUX3Q4a3JabGItc0MzZERIcmtyYlhSYU1JTFlFeXFwTXJWTDJBM3YybDZad0JyWTgwOXM4ZVI3V3ZWTEVfMk1vVjFSU2ZnNGFKdU5JRVU5YjY3TGxhdFBmTWdMT0ZOWGlxQUtUUDB2Q3pDb3k2RDg0MG5OX3ZaNWhXSExWVktjcGNXcVlQbnJTeXZpbVVwNi1KOWVIbDFMMzlrY3NBeHJ2QjdDc05l?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 官方信息索引",
+      "source_id": "doe_energy",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-12-04T08:34:14+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Call for Comments and Notice for Public Consultation on Draft DC Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "4ad14e6680a9a50d7a92",
+      "title": "UnionBank extends funding for 25-MWp Philippine solar project - Renewables Now",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYk5RYTgwb0RRaEVXM0ZFaEtGUTRKTFdJcTNpZFlfV0xpNi10dWJ5aXBoNU5ncWpfQjZCY2pQcU44alk4YVlla0U0T1R3VzROTW1Edkp5YTBjU3hHQUVlX1RBOEV2OElKTldwYmxmM3JRTHFNdXZkY090TkNOMGgwcUU0MFBaeTZ0RktFdDQ1Z1RNV2lNX3Y0S2g1UUFWYnpwUkJz?oc=5",
+      "publisher": "Renewables Now",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-12-04T07:40:42+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "UnionBank extends funding for 25-MWp Philippine solar project Renewables Now",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "c3b4b64624e6d823034a",
+      "title": "DOE ramps up efforts for safe rooftop solar power installation - Philippine News Agency",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2I0Xy15VFJyY25leldrUzR0UjlVQVNEbDU1NUFtZWw0aXhxOFd1U1FvbjBNNnl2Qm90Y005d0xxRTBSQnYtdWlvaU93MHpaNU1WLUF1VEtnc2hQcnZmSjVMV0RjM2Q2cUg3LTlmblZtQmFlTVBRNmZIS0xoYXU1Nm1PeVFKQjFjMmtSajdpSzZLM0htOWFlTA?oc=5",
+      "publisher": "Philippine News Agency",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-12-04T07:33:25+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "DOE ramps up efforts for safe rooftop solar power installation Philippine News Agency",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "f97f75e7280d56795740",
+      "title": "August Energy turns sod on 18-MW Philippine solar project - Renewables Now",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUXdEVFprUS1DSkJMY01KLV9rMlNDdGxSSUw1RGRmOXV2MGc2SGhCTGVQOHlmTXdKcF9KejlpMS02Y0J2U0Y0aWt3QTJsLUpsMk9fLUN4dy1iX0p2VjZQY1BtZXpUV3ptc011Zk91RkJBd1dhdmUxaUZhUDBtYnFuS3BCWnBkSUcxTDFrVGZRTU1RakxjS2lxMFoxSXlEdw?oc=5",
+      "publisher": "Renewables Now",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-12-04T05:51:59+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "August Energy turns sod on 18-MW Philippine solar project Renewables Now",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "8c9ded5a1a9a3fabb616",
+      "title": "DOE Consumer Safeguards as Gov Expands Access to Rooftop Solar - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNTNWNTVxODRSa0FRYVFYSmpQaDhTUTVDNTVOM01jaVR1dk4zX2swYjNQWWVaNmRwRS02VzB6c1ZlNkpRalRfazlJc0FJR2dHVFQ3dS1KRWxZRXAxWVJDRHZUX0czcHJacDRfRENzT1UyaXlxMV9EbUo3QXo2SE1IWGVvOGU2RkExNzNuNHQ2SENJajJMYVZ0SWo4VXZCa3NZ?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 官方信息索引",
+      "source_id": "doe_energy",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-12-04T05:43:10+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "DOE Consumer Safeguards as Gov Expands Access to Rooftop Solar Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "371f05442325eb0a559a",
+      "title": "J&V Energy Completes 3.77 MW Rooftop Solar Project in Indonesia - Construction World",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYUI3TV82OTB6S0lKempvZy1hdENHam9yMWdCb0lKTWhXXzlMbkFmR2JDMkN1bVBvSFV5Q3hVaTEwQU5DQ013emNTTkVpaC02NUtfQ3FKbHFHQkZBbURRUHhnME5SajBNT09oaDRleG4tT0MxcmJnbHNvUml2R2RtUXpyVkZmYzFQOTYwTDVZUzI3ZG9oc05lZEVKeW1RaWwzT21GdGVaODQzTWV3VmxlV1FONldBOEJxZDVna1VKbFNWM0ZnWklEOWRFcnlnNkstOGFvWWNCZGgyVVJZdXFobjhTVHowdw?oc=5",
+      "publisher": "Construction World",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-12-04T05:15:53+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "J&V Energy Completes 3.77 MW Rooftop Solar Project in Indonesia Construction World",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "34fa0dc79b1b9cca8551",
+      "title": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030 - Energy-Storage.News",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNjFDMGl4N2dvaVNNTUpjcVVnX2NxU0czaVd0VGtfa3NGR0ttQXBqc0I4RHQtNUE4UGFlQ1Vhay1fR1hsRzQ0Tmt2Q1BLMDRzbVRWZHNSek5hV2hyeDZCYmZrejJKM1VjZlVSbnA2ZHVFX2VJdi1ncXdSbGt6TTBYM1FZazZla0wzTU5TRVFIc3d0di1aOFlIM3VHMmYyVGRwM2NmeUxFbk9rTXp0TUJrYldMVVNUTHNEa0QtUG9nWXhVVzVBZEdydnNVSF90MTFROUdXQkdQLXBwYzU5ZGc?oc=5",
+      "publisher": "Energy-Storage.News",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-12-04T03:44:13+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030 Energy-Storage.News",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "540125772e73faaedaaa",
+      "title": "MGSP Installations | Microgrid & PVM Database Mapping | DOE - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DQTduNEstQzZ1WU9RajRiZDR2b0ZlM3hZY0ktSmluLUlWZTFUWmUyZWM2b2ZiYU9WZlN0eHcteGh4aW1CODY4V2gtVngwS0ZoTVNSMnlVOUFNUFdvcngzbHBESUFsaGQtd1hqaA?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 官方信息索引",
+      "source_id": "doe_energy",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-12-03T18:43:35+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "MGSP Installations | Microgrid & PVM Database Mapping | DOE Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "35a3de7711e5808b79b1",
+      "title": "PetroEnergy unit gets ERC nod for Capiz battery grid link - Inquirer.net",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaG1FNjNCMW5DcGVpMm5hUmZjYlU3ekNya3IzaXE3TEducy1FT3N5ZW04Q25qNWF0N0I4aDFXMlFneElwVUFIOFZfNkhuNEw0T3NJalE5RU9zUHNXdzRQb3I4Y1FtdnJtU0tYekV0eEU3ZTdqX28xMWtPYkNtUTZwX3RjcHZ4WnZZU2hScFh5dUxuMW95WmpkRHln0gGfAUFVX3lxTE5xZDVSZDZDSVRRTGJPeTNuNU8xUHpoTHdnbXV4bXNsRERfemV0bVZPZDZKWjdvMF90blZ2VWJXNVVYNzBqWURTY3VraXNRcGtfbXJKM2hCWkE5X2RJMW9CSlBSZTduTTgtTnhfOW43Ulo3RHpNZm1RZ2U1Q1pKelM0cjhfSVNuazdmNnF0Y2Vwa2J0REplZFJBSjFMeWRmTQ?oc=5",
+      "publisher": "Inquirer.net",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-12-03T18:14:00+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "PetroEnergy unit gets ERC nod for Capiz battery grid link Inquirer.net",
+      "review_status": "unverified_discovery"
+    },
     {
       "id": "67e049f6162880049d27",
       "title": "Yuchengco firm’s battery storage project approved - The Manila Times",
@@ -15,6 +183,20 @@
       "published_at": "2026-12-03T16:09:00+00:00",
       "first_seen_at": "2026-12-03T16:41:10+00:00",
       "summary_excerpt": "Yuchengco firm’s battery storage project approved The Manila Times",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "1f6ff9018fd31a979885",
+      "title": "PTV. . #PTVNewsTonight | DOE welcomes Aggreko’s work on solar and battery storage hybrid systems - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRkxUc2l4Y1U3SVEySGJ2Y0E1Y2h3NjNIVExNUUpFb1l4MG1hdDdGX0tjc01YQ1ZWRkF2dEZyQk91RGZUS0pOQUkxY1JzRWJhdmFfZ3VfYUZaSUVwTVFwNDJoT3REcEcyVFN5VzM0bXJxZUVKZk02MnUzNFo0TVBHZG9idnZ2X2UxWDgwNUx3SjgzNHh4bEQ0QzR2bm8yOXprQzlkcFBqNzNvMjlLbjFVRmFfTVJrTURONFFnVG1GYURCakVIZzBYZXRKUG9NSzNFcHc?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-12-03T15:09:28+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "PTV. . #PTVNewsTonight | DOE welcomes Aggreko’s work on solar and battery storage hybrid systems Facebook",
       "review_status": "unverified_discovery"
     },
     {
@@ -102,6 +284,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "70ad0b0b04bd69c7a287",
+      "title": "$337M Hazelmere Data Center Project Rejected Following Community Opposition in Australia - Construction Review",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUIxYWlYZlBJZ1RqUnNLU0JCek1yaWphYnJ6ZzdQNXRoUENtX3JXVG9PYWt0b1FxZ0N6NmwxejA3eS1hMC1VcFdUTXB0dGZQZVRIUVNIcjFWcEVwNjdidUFiZmRtekhjR2dRMGl4OWZiVS1fQUEwTjNYUTJUVnZWdHR1TGZ0R2Q4S3ZZTnY5VlpfcHg3aFZ2OGJTZFhydGtHeWFuR3NTNDdueHEzd3hQWDA4QUJTWTRCTklXY1NnSk43ZGc?oc=5",
+      "publisher": "Construction Review",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-12-03T11:21:51+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "$337M Hazelmere Data Center Project Rejected Following Community Opposition in Australia Construction Review",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "a28ad774967fee0cb551",
       "title": "Apple spotlights disabled parents in new accessibility film - ABS-CBN",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVRUMlpMbWpRb2lJelhIT0NlbG5vX0R5SFh5WGkyaW5JZm9LakZ6QWU2czd5U0J4bzNSZjU1MjlTRF9RMkxzSFNIeEV3Y2ZnYXJJVnozcjBqaFNQcG9GX0xuOUhoVDlmNlRxeFJ4aWJad0kwOTJQLUYxbE13QlJCc19zQkZRcExMVERzLUJLX2liS1laTWdGUS1VaUtNQjhQUkZVbHdqZzl0M3BEWE9ndG5GdDk?oc=5",
@@ -130,6 +326,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "f88bf80458afedcbcd03",
+      "title": "Families priced out of rooftop solar could benefit from new financing push in the Philippines - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMERoaVRGcDFLV1hkSzFKc1dFUWRvMGo3c2xBaG1ncS1GVXdGWjRGeFZIRS1WcGI2R1VzMEt0TjFVckZQWl9RYkVhS08zN3VlcFJBUXBibEVHZWNfcXBpdl81MzRXRGR2dFFMSjIwSk8tenJzcVUxajdMUE1LLUJ5Z3FuUnE0WkJuYXB4ci1oa21oUE1tQlZF?oc=5",
+      "publisher": "Yahoo Finance",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-12-03T10:01:00+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Families priced out of rooftop solar could benefit from new financing push in the Philippines Yahoo Finance",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "1cf25094eba3b3b1fe06",
       "title": "EV Charging Infrastructure: Five Chinese AC and DC Charger Suppliers Ranked - EIN Presswire",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ2Y0WWdSa1NwWkZtWWNnQUltckFaSU5yMDJiUjRvRFNOSlBMcFc2T3JxZFRXU0ZQdmszOFNfU1I3NlNLbFNCLVkwWW82OU1vVVR6VHdwSDVYUkMza3g3bERXUTItRk1xZHpPYUdDODZxckp4aDhOOTdZVUwzYUNqOUQ5VUlDUlBBUndsMlZqZE9HVEJhejN4LU1xQ2xxTTZINm5JeDZkazQ3WE54dHNUS011enRqLXNfeFREem5B?oc=5",
@@ -141,6 +351,20 @@
       "published_at": "2026-12-03T09:27:00+00:00",
       "first_seen_at": "2026-12-03T16:41:10+00:00",
       "summary_excerpt": "EV Charging Infrastructure: Five Chinese AC and DC Charger Suppliers Ranked EIN Presswire",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "f90f04c84839f5caa103",
+      "title": "GWEC presses DOE to hold 3.3-GW offshore wind auction in January - Power Philippines",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXV2N0p6ZTFTeVNJSmpvY3ZUUFBSeTc4VU5rTkpsUnc4VmtYRGJCYVFNZXJHeEZiYjBGb01zcXRTNGR0NHYzWUZhd082Ynp0cExoNmVfRi1LNkVad01waFlMdVY4ci1QVzVJa3h1QmdtbVh5OEMxbzBKSEwyRjV2ekRCVVJsYW1sUmYyQVNibnM1MXlWTE1EQVVB?oc=5",
+      "publisher": "Power Philippines",
+      "source_label": "菲律宾风电项目新闻",
+      "source_id": "wind_ph",
+      "source_method": "google_news_search",
+      "category_hint": "wind",
+      "published_at": "2026-12-03T09:07:34+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "GWEC presses DOE to hold 3.3-GW offshore wind auction in January Power Philippines",
       "review_status": "unverified_discovery"
     },
     {
@@ -242,6 +466,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "767303ad7eb81858ce72",
+      "title": "Clarksville Approves $55B in Bonds for Serverfarm Data Center as Construction Continues in Arkansas - Construction Review",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMnVjUjJISmw1M1A0Y0NjdWRrZ053cUQtNHBmeTdRM3YyVFFGVlZnTHlMNFZ0SlNYQVVLUExzbU1Cb3VpanVid1Q5LUZaM2xsOGZjd2dnM21tYU1QWHpva1VDMGI5dUV1S2N3dVpWcWM1dEpjVzhEem04VXBWYmZEdjVTTzBLQmpHQnRmaS12a1BsaDFCZUROeFAwX1hDSEJ1bzBlN0NKWkJwRXVzN3hpYV9LQ1pXbWV4VE5IM3lPTEJkelJUVVlQVG9RUzYtanVHaGc?oc=5",
+      "publisher": "Construction Review",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-12-02T10:36:01+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Clarksville Approves $55B in Bonds for Serverfarm Data Center as Construction Continues in Arkansas Construction Review",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "07a1887c2d0057fb4711",
       "title": "Philippines Breaks Ground on ₱2.27 Billion Pambuhan Port To Accelerate 178 GW Offshore Wind Potential - SolarQuarter",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOVhxSWR5ZElpbzNNTnh1MS12a2RSNnZWVldPb3Z1eVI5SmhERmJRT0lIbFBQLUFvTWw4Rjg2UGRsOEYyYTdMT25xX21ZR3dfenJrQTRUTFJVT2k1aFcxUUxKdUlhX0huclphZ1pTcDlXSkxaaDRZd3FQVmVtN1NuMUJPNE4wY2ZGb28wcjYxZHVWczU0b2FTSFV1eTF5WU5yV0w4US05dzJYSHRPc2JBdnh3bndMV3g0blplNVF1NWZoTHVsc05hVkk4aDh4OWhVLVNaLTFOZXVvQldqRmE0?oc=5",
@@ -267,6 +505,34 @@
       "published_at": "2026-12-02T10:33:27+00:00",
       "first_seen_at": "2026-12-02T12:31:41+00:00",
       "summary_excerpt": "Asia Pacific Solar PV News Snippets: TNB, Google Join Hands On Renewable Energy & AI & More TaiyangNews",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "17597b90bff3457effdd",
+      "title": "Global wind group pushes for on-time energy auction after port groundbreaking - ABS-CBN",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSVEyYmxLbVB1SUh2UTRKR1B4UHpIcmIzWEFsZldCSVh6UXV4M0FkWGEzMjE4Nk5kM2JxRUJydGZ2YnRTM3RyVm4zNU9PcHFqZkkwQnFWZTlJS3VVcHBSWm9kQWlab1RYUkF1Wms2ZW9yWE9icnZYamJUclA0S19FTlRpNmJFYkx1dFZzTWcxNHFGUko3dVhYUlR0YUNJUTZoZHJNVHZjb19Ic0t1ZUhFN1NrdlJocXI0RGVqV1d5OFIxQ1RJVU5OdEx3?oc=5",
+      "publisher": "ABS-CBN",
+      "source_label": "菲律宾风电项目新闻",
+      "source_id": "wind_ph",
+      "source_method": "google_news_search",
+      "category_hint": "wind",
+      "published_at": "2026-12-02T10:16:34+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Global wind group pushes for on-time energy auction after port groundbreaking ABS-CBN",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "302e69e635cfef0de94f",
+      "title": "Chapelcross Data Centre: $21.77bn CX Technology Construction Plan Faces Nuclear Radiation Scrutiny - Construction Review",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWnZlU0RVZU8tck93TmNlcWh4Y1phM2tydHN1bVBraF9oZ25yNzVSdElaalNOV194NkM4cXJfSUc5QVZvY0tNTElwZElvRVZLaUd3MjdxbDdoMkZIVGlVYms2bUcxYWpNOG5aWG5HOGNja3ZnMWlPNC1CYVNGWVVMdzFtbENoSkJldlVPUjFvSFNibEM5UENKekZuVU5tTEJIR1lEd0d0blNtMnJ4S1RoN1lGNnRDQnVYdjhsVHdPMlVkMjhLSFJCZ2RObmEtekU?oc=5",
+      "publisher": "Construction Review",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-12-02T10:06:00+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Chapelcross Data Centre: $21.77bn CX Technology Construction Plan Faces Nuclear Radiation Scrutiny Construction Review",
       "review_status": "unverified_discovery"
     },
     {
@@ -340,6 +606,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "6f07609dd15a51bfaabe",
+      "title": "Cheyenne Power Hub Project: $7bn Energy Build Faces 1,700-Acre Public Land Closure in Wyoming - Construction Review",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWXpMak9IOGh0dzFiSUtULTBYUHcwZGQxbUtCWGt3aXhod1BTRWxLNl9yZkNBZ0dZNEpkWEhXMFJ0QWp3RmIzY29leFNxTks4YUlibWxud3Fuc2lVWDUyRkZoUzdIb21LUkVXR0pzRGVUMXpuWTFPbk43WXM3dWNCcUwtS09CSmN4TlRVNkpBbUg3eExxSloxRjBVSGIxR2JRQ2hxWk9sbHVSeW4xVk4ybFZqeUlac0Z4QVlPbTU2U3RDbW12dUxz?oc=5",
+      "publisher": "Construction Review",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-12-01T18:47:31+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Cheyenne Power Hub Project: $7bn Energy Build Faces 1,700-Acre Public Land Closure in Wyoming Construction Review",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "abd485f430611ec0c0ff",
       "title": "US says Pax Silica aims to diversify supply chains, expand technology partnerships - ABS-CBN",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc1BtTEh5VGJhODdITi1JT2ttN2ZDMjdxWUpUdk9jeVdBODN6ZmNPV2Nkb3NIMGVDN21iYVBPQlo2MTFxMFVXX2RtUWQ1R0ZTUlBlYVktUGs0dUFxckc4TDFzRkxlZFRaRzFiTUFycXo1NHV4dVdzcmFpTU1sY1l0bXZDZmhiRjdzV0J2UG9hYzNrQ2xycUN5WUxHdlVBb05uUDFVMXBqWm5TVHJJV1F6SzZOdWJfazdZWF8tUV9BRVZoYkQtZ25neUFlQmhNMV9BTlE?oc=5",
@@ -351,6 +631,20 @@
       "published_at": "2026-12-01T17:55:28+00:00",
       "first_seen_at": "2026-12-02T12:31:41+00:00",
       "summary_excerpt": "US says Pax Silica aims to diversify supply chains, expand technology partnerships ABS-CBN",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "327f41b4513fac69255e",
+      "title": "Kurri Kurri Data Centre: $2.4bn Construction Plan Faces Grid Scrutiny after 759 Submissions - Construction Review",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdmFZLVNpQWNTWm12cnIxT2kzRzJlVThWZUdOZ1VkMkd4WTFEajdNM1hRNFE5eXhnZmxKdWlpVXJOM1pDRmpqZU1HZmh3aUVFb0ZDT0l2TTBwOFBGZzlWaDFkcEpUQnBPVG5EVnJWWnBvWFpJOGpUM3ZCR0l1LUFzYl9zdm5ldDNKTGY0YUdFckFFVUplbmo5RllqU1B6Nmlhc3RJU0dvM1VFdHJqcXJSNFViY1J5QWpPcjUwa1FnblZPYXZUdC1hRU44MUh5c2c?oc=5",
+      "publisher": "Construction Review",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-12-01T12:35:32+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Kurri Kurri Data Centre: $2.4bn Construction Plan Faces Grid Scrutiny after 759 Submissions Construction Review",
       "review_status": "unverified_discovery"
     },
     {
@@ -407,6 +701,20 @@
       "published_at": "2026-12-01T09:57:27+00:00",
       "first_seen_at": "2026-12-02T12:31:41+00:00",
       "summary_excerpt": "Why Australian Data Centre Boom is Facing Growing Opposition Construction Review",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "ae9d42c263da594702fa",
+      "title": "Mamre Road Data Centre Campus 1.2GW Mega Project Faces Community Opposition in Western Sydney - Construction Review",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZm11VnNlTWZ1Nl9QUlFmblBpdU9BVmdaQnRfU08xSEtmN1Zpc0xlU3hXNTVJM2ZBaU9sRlVZMnA5UVZHNXZNSTJqbWZsdWlrM2JPTXNaWlA4bGxNcVNwNlpZbURoLV9Gb05aYVYwNXdwY2JMclhFQ0xFemhWYzRMc0VRSm9FWlV4emRQOVAySXpMVWZwTkI2dTVydE5tUGVXaEdiQmFKcXdRNWJIYnduOXV5VjJrSUNxSjFHV0tONHFFRTgtYkJpMUpxWQ?oc=5",
+      "publisher": "Construction Review",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-12-01T09:47:27+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Mamre Road Data Centre Campus 1.2GW Mega Project Faces Community Opposition in Western Sydney Construction Review",
       "review_status": "unverified_discovery"
     },
     {
@@ -1054,6 +1362,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "4554a5a4dff43fc1d671",
+      "title": "Data centre by Bushey travellers site refused permission - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wLWlUNll3QnAtV2ZrdEpmZ3hPX09uYy1DdWJuYkhybTBuN3pyOGROQU14YlU1QjE4emdEd25qX0xrVEVadjNjWm90M1hMTHZnSU0ydUxGYmFhVWpybnc?oc=5",
+      "publisher": "BBC",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-27T16:45:16+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Data centre by Bushey travellers site refused permission BBC",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "32c5488df90cfb3c393e",
       "title": "Exploring new solutions for power grid bottlenecks - The Manila Times",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcllaM0pYRlR5ZFhOU0tBTjFmQ1pvQUk0N2wtdmVwaEZIYkJDMzlRSmh2VVp2RWFrdW1UZklYWEF5dGJERXRtSC01UWd6NUx4NTVwcWRXMmpLM0xtT09rRk9FSW9GbGY3WWFHNTdYNW9oZ0ZXaWZMS25XWWI0SmFxcXRlTnZmRm5TbE5rcnlRcXBkdE9zOTVuWEE4eGZQVjNNQWM2ZWJ0YnFfdU8zaW1JNVRDUjhwV1dEUjlaNHZ6ambSAcYBQVVfeXFMTW9zQnFXMTZQNEdnU3RRMUdtZUstMEdySGo5aTV3NFdybmRXMTh5dGFwbHpRZjhMUDZDUllvVWxMWU1xbjFiRWZ5OTcwVmNjWGtSSWhtdlNMbVFLbkUwb0Q5eVgwRlVtcUFLeC1BV0oxZWsxcjY4OGRiSHpGVGNGTUJmZ2FlUTZlLUFKOGFrS2xwNlNoMVdPcUhQT1NQUm96WmMyeWpabU4yNWNkaWdVTTdNajdoVVlUWU4yN3JRMTBzWTV2LU1n?oc=5",
@@ -1219,6 +1541,20 @@
       "published_at": "2026-11-27T08:04:31+00:00",
       "first_seen_at": "2026-11-27T10:59:02+00:00",
       "summary_excerpt": "Philippines starts wind port buildout ahead of 2028 target Manila Bulletin",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "87d576f25789946663a6",
+      "title": "Western Downs Digital Park: Australia's $32B AI Data Center Project Faces Regulatory Hurdles - Construction Review",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV2hjYlJ1NjNXNkcxVzFwdWtka2VLU3NCbllfeVZlOWxJUnhLMk8yNnZYMV93bHVydUZsMnFQUkhObEJ2V2FtY2ZNTDNmRmVtNU1QSEpqc3hBNDVrMVFsZk5nMDBLckE5NV9OZHVDYk9rc1NvZFVKVHZFcExHa1hGQkk2UUxQV3c1b1Q2N1JGTWlsNHpiZEhUNlAwQ2ppd2VQYy0xaWFtWGNndG1lejhDbVhCa3RDWkE2RGhUZlc2REVCMUxSWFY2dDRZWnJlbXY3Z1Qw?oc=5",
+      "publisher": "Construction Review",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-27T08:00:00+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "Western Downs Digital Park: Australia's $32B AI Data Center Project Faces Regulatory Hurdles Construction Review",
       "review_status": "unverified_discovery"
     },
     {
@@ -4232,6 +4568,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "de8b9c5b260c635dad9f",
+      "title": "What It Will Take for Pax Silica to Transform the Philippine Economy? - fulcrum.sg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcHBxWWFFRkR6bi1yQUVIOXlpTkhVNVF1Q3lseHdSc2FUa2RvbUNMT2Q3Q3RnLVJId2ZleUY5Wk1tVms3ZWo3VGlIdDRiUHlfcENMNkZOQkRVR3RnUEZSRTg2cGFoMGVYY19RRG1yOU50ZTFPNHA1OFA1Vl90SFFka0tQa2NVYkpzQXlPdDRnaXhaOTVVWUhkbDMxSnNCQ0twUHNzWDlWeHZWVW1WLVE?oc=5",
+      "publisher": "fulcrum.sg",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "What It Will Take for Pax Silica to Transform the Philippine Economy? fulcrum.sg",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "b971ce5c08dd9bb55fa8",
       "title": "Raslag unit advances plan for Philippine solar-storage hybrid - Renewables Now",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUlIckdNYXhYLW4wT0tHUUJ2bEpadThKcFYyZ1hkOFBuS1BLUEZsWVdSbHJpUDhVOXVRYmpsZWtuYUM3aW8tNHBnN0xOUzAyTnNKajh1WFZDWkhVUGRRTXk4U3pta0pqWXJycTc3WVZtYzJIUzlBVVhqaUNscXIxMkgyaWNhb2hYQVprT1hOX0IwRGFwdGF4d3NGYlhlZlZsTmpr?oc=5",
@@ -7239,6 +7589,20 @@
       "published_at": "2026-09-09T07:00:00+00:00",
       "first_seen_at": "2026-11-22T06:56:34+00:00",
       "summary_excerpt": "Bid Bulletin No.4 Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "a8412c7653cd0e1c0d18",
+      "title": "GEA-WTE ANNEX A - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QUnY3MkxCeC1lcWJTUU5aUVQwOXk2YzF2a1l0ZXktX090c184TDc5clRJalJubG5VR0RaY0hxZUplWGdBT0NrM1Y5QzJxLVltYm42ajNfRThHLWtNNXZYNkY1Z3RqbENxcmc?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 官方信息索引",
+      "source_id": "doe_energy",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-09-09T07:00:00+00:00",
+      "first_seen_at": "2026-12-04T13:42:48+00:00",
+      "summary_excerpt": "GEA-WTE ANNEX A Department of Energy Philippines",
       "review_status": "unverified_discovery"
     },
     {
