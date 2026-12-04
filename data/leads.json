@@ -1,8 +1,36 @@
 {
   "schema_version": "discovery-leads-1.0",
-  "generated_at": "2026-12-04T13:42:48+00:00",
+  "generated_at": "2026-12-04T22:03:18+00:00",
   "source_note": "RSS feeds and Google News site-restricted discovery indexes; not a complete registry or verified projects. Links may be Google News redirect URLs.",
   "leads": [
+    {
+      "id": "45f06649891dfbc9faf4",
+      "title": "Security Bank backs green energy with P400-B loans - Inquirer.net",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV1pFYjltN2VZM29tSnpYdjlfeG5lUWpRMTVqQTZ3X0sydWF3QXFJenpfbnlfVHo0QzIzbDdZT0ZjbHBPM0NJX09Ic0JUVm5EbVcyZ2FHNmhjSDhBWTZwcTZ3amtpNC1ZYVdJcGJoTy02SzJweTRZOU4ybHJrX2VIbWl6Rm4ydnJHZmNjZjR5ZHnSAZYBQVVfeXFMTXZqTUs4c0xuVk1RbFpxbHRTbjlCcUxYdTVfS0ZQUV8zNk82M0FTT1pQOTNtU0ZfV3ByUGgyVWZfcHdzVEV3QnFtVkRyU2NNVUlORlJBVmJHNW8wcl9WNTIxR0FFWm5KRTV6bDRRWk81ZjZ0Ymt2d3BpenpxSWg5Z19hVDA0N19LNGFJLVBQczd6THVUNGNR?oc=5",
+      "publisher": "Inquirer.net",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-12-04T18:04:00+00:00",
+      "first_seen_at": "2026-12-04T22:03:18+00:00",
+      "summary_excerpt": "Security Bank backs green energy with P400-B loans Inquirer.net",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "2dfe107feec0c412c3e8",
+      "title": "Bid Bulletins for the Coal Bid Round for the Award of DP COC - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQUg1RXJQekM0WHEtUWNTSEJ1UnFBRlVhZkxGUHkxejdBQVZVal9Fakd1cWktZk10WndGQnRubkw4b1pPcC1fSnd2WjdvQlhQc1ZMS1o5cFNpNnBUMHVjQ1ZLOWpQdmJMVjhwLVllVkVGUlNOV253bzUxeWlSMlZ0OGppWHJxRXpmdGwtMlhweVBES3lyNUlqTGVBM3YwSzhzem5hNDFIZmphLUkwVkNKMlVxOFJTUWNseWo3TE1CVC04QXRwM0E?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 项目及招标索引",
+      "source_id": "doe_procurement",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-12-04T16:33:12+00:00",
+      "first_seen_at": "2026-12-04T22:03:18+00:00",
+      "summary_excerpt": "Bid Bulletins for the Coal Bid Round for the Award of DP COC Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
     {
       "id": "8d00752d3466e8bafb55",
       "title": "Philippines Begins Building Its First Offshore Wind Port In Camarines Norte - Marine Insight",
@@ -15,6 +43,20 @@
       "published_at": "2026-12-04T12:32:38+00:00",
       "first_seen_at": "2026-12-04T13:42:48+00:00",
       "summary_excerpt": "Philippines Begins Building Its First Offshore Wind Port In Camarines Norte Marine Insight",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "b08883bebebcf7da3a25",
+      "title": "Dumaguete firm eyes P1-M annual savings from solar power By Mary Judaline Flores Partlow DUMAGUETE CITY – Perpetual Help Community Capital, Inc. (PHCCI Capital) expects to save more than PHP1 million annually in electricity costs following the inst - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQTdSU0xVOXhGT29PQUJ5dEJHb0J3eFY0aGZNN2wtUWxlcTNEakJWUWlJRVZIb3dGRUo2ck5Ed09tRElIOWhoZzlWR0NjaExMdmdwREgtRDRlV1pacngzM0F3UlpXMUxsSHJGM05aVkdVT3NmejRHdGk4cklBN282SWN5V2xIQTAzXzhtbEJKZmlQRDBlUkt1WVZIX2VxanZ5dmxrWkNSYUhPWjAwSVg5cExqRXZqQ2prTWkzVFhVSEV1SC1oUkg4N0hKSnZ2eU9oTVV4aQ?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-12-04T12:00:24+00:00",
+      "first_seen_at": "2026-12-04T22:03:18+00:00",
+      "summary_excerpt": "Dumaguete firm eyes P1-M annual savings from solar power By Mary Judaline Flores Partlow DUMAGUETE CITY – Perpetual Help Community Capital, Inc. (PHCCI Capital) expects to save more than PHP1 million annually in electricity costs following the inst Facebook",
       "review_status": "unverified_discovery"
     },
     {
@@ -312,6 +354,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "221f1940ed64c1b7cdce",
+      "title": "Citicore, Levanta sign contracts for 56-MW Camarines Sur wind project - Punto! Central Luzon",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ2NOSUkxUG5vdHl6dWJhYnRYaF93MS1vUk9HVHpYTnBzaDhMM0FMUWQwMERoaURCeFRYQUhUTmZ5RmN2VW13Q2VNcmZ3MU41cnRXTUZuOFFEbktGVjFNQ043aloySW5ybG5BMnNETVY4ZEJzTmZ4TGhENk5LTkNxWF94X1NQS09NdlpMd1U4Y1ZxZ1p0?oc=5",
+      "publisher": "Punto! Central Luzon",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-12-03T10:20:41+00:00",
+      "first_seen_at": "2026-12-04T22:03:18+00:00",
+      "summary_excerpt": "Citicore, Levanta sign contracts for 56-MW Camarines Sur wind project Punto! Central Luzon",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "9cddbb9f2b56b708d8c7",
       "title": "Police raid South Korean man's home over threat to Claude AI chatbot - ABS-CBN",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMl84UE5GRVpOYWFVRDJXVUVpM3k1Qm92cUw1SVo4cUJFOENBNmVXRjVsUHNSZWxsZXg4WS1OYnpqZF9uMmlmMWtPWFNnNXY1cUJ0VjJaNHRJcVBQc3F0UkRtX2VFbW5WVktLdjJXSmZZMEM0T1F0VTFsam1CMExqbEJDSVR2aHEtX2JrWE5TSHJwdTliTXFyMXZ2LVg5YnEwQ1BKbGthaGFickF3Q1F6RHJzWmpzdmYxbWlnSjRvZjU?oc=5",
@@ -379,6 +435,34 @@
       "published_at": "2026-12-03T08:30:09+00:00",
       "first_seen_at": "2026-12-03T16:41:10+00:00",
       "summary_excerpt": "The Energy Regulatory Commission issued the Philippines’ first comprehensive energy storage rules on Dec. 1, 2026, allowing the National Grid Corporation of the Philippines to use its own batteries as a last resort to cover up to 10% of any reserve requirement in a grid. Link to the full story in comment section. Faceb",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "89be136bbede3ab9ed0e",
+      "title": "The Energy Regulatory Commission issued the Philippines’ first comprehensive energy storage rules on Dec. 1, 2026, allowing the National Grid Corporation of the Philippines to use its own batteries as a last resort to cover up to 10% of any reserve requireme -",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUFgzV2hSSXNJeVBZVlM2OHFBNThBWkNwZDN3S0taUVhWNGdsSExBSE42NG5weHBmcTFub1p1eXM5Z2ZKOE5qbDRNQWlQYmp0VEhoLURJWEFoQzJlSzJYcXM0M2xZbFVjd0k3QUtrVmhjcUp3dHFvYkZ2cktnTWwyU2ZfR2dpRXg5MndMVzh2QTFnSGdfYU1adHVra29FZ0Z0R1Q4cWhhYmJzVzhaVTl5QnVkRVd5UXlFcXdpcm56VkFNT3VHX2hHYXY4RWh4WHBkcHZqbV9zcW4wcnU2eFI0?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-12-03T08:30:09+00:00",
+      "first_seen_at": "2026-12-04T22:03:18+00:00",
+      "summary_excerpt": "The Energy Regulatory Commission issued the Philippines’ first comprehensive energy storage rules on Dec. 1, 2026, allowing the National Grid Corporation of the Philippines to use its own batteries as a last resort to cover up to 10% of any reserve requireme Facebook",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "98977731866b1b6c84a6",
+      "title": "Acer remains top laptop brand in PH, widens lead - ABS-CBN",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUxzQjFvQ2did19oeXZYZ3NveVZDSFJlMURjOUgtZ2VRN2xZd3Awcy1tNkwzdDFwYk90SkZheWhiZjlKQks4bWt5emZ5dkI0MFlRdnBxcDJkOUxGNTJTZE1XV2RPdS1IeWJXVnpYcTM5VG1ZWWM2VjF6MmlaejNjT1lRRmtNNEtiUC1VQkhSNER5SmZfUVNtS0k1TURpb21Ray1kbQ?oc=5",
+      "publisher": "ABS-CBN",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-12-03T07:24:56+00:00",
+      "first_seen_at": "2026-12-04T22:03:18+00:00",
+      "summary_excerpt": "Acer remains top laptop brand in PH, widens lead ABS-CBN",
       "review_status": "unverified_discovery"
     },
     {
@@ -2496,6 +2580,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "ee14c87e5ae5a0442064",
+      "title": "Palace maintains no data centers planned under Pax Silica - Inquirer.net",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3VtTVR2WTBGdWdHbHZ3WWFPSlNLeGtSaHg0Z2VvcENwQXNjZUlraHVPa0pnYVNsNU15STdTUHY1TDN2ZVJDNEF5WHJVZVBxZVRUTWx1dzFnQm1fODF4TWNuRmJTbWE0LVVFa09salRWa0t1Wm4xRzh5b0Y5ajNCZWxHdlQ5ZnZXSVRxODBwTFFTd21OSUx0Tm9fNNIBoAFBVV95cUxQVm5BNlRGNWtuSVZPdmkzbXFXTVlOMzRsZ1BYRTVUajhjVW5xX3VSRy1xVTBDcEhsZDN6ak5FLWprWkRsRGcyVzdEcmhmaXMzNWpNM3FLeFFwVWFHalNva2haWHFQQ2Vhc0xIX3pBYzNNeUtMTUQ1SHNqdlA0bmhLd0NGd1ByMFlESG9uOHRDbmpRbUU1TS11QXlOSGVmWWMw?oc=5",
+      "publisher": "Inquirer.net",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-24T08:00:00+00:00",
+      "first_seen_at": "2026-12-04T22:03:18+00:00",
+      "summary_excerpt": "Palace maintains no data centers planned under Pax Silica Inquirer.net",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "10f5b13adce881877148",
       "title": "Ex-budget chief, Legarda's former aide, ‘yaya’ among incorporators of Leviste's 35 solar firms - Bilyonaryo Business",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbkJkRDVWRjVvY3dkSzNCRUdqZjl0aEw4b1dGSUE3SUJUWVZIM2hGa0tDYmRsRjhCR3dIa2tjR2VITEdqZFI2alVobHQ3WThBOWF6b1V6emRFcUxraWEyNEg0MDlramtVLUEtVUlnYVZlMGd2ZnpBWGN0LWZZZW5DNG10M05CTDJhSW5PTHlYZU9PTGlwYkZTeVlVQWkzLXZlV284S1NySngwWXg0TjFSYVJ5b24tMzdmbllqLXJn?oc=5",
@@ -4120,6 +4218,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "6850e494b9988bbc6927",
+      "title": "TV PATROL: AI at mga panganib sa teknolohiya tinalakay sa ASEAN Business and Investment Summit - ABS-CBN",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPX0JCVUVIOFRtQ1pYTjNMNnJYVEptb18wNDVhT2F4MkJ0bTROaHBRek9MT2NJYUVvZFFQaGJnMXFsTkNta1AyTGx6aGtTV2pWMDlnZmV1ZmtQeXNuNE05a0tSUW9vdUF0cTNRbHYxNFh2bU1uUGdIM3NvRkh5TVh0SVVzX3RkTnVZTXhBYUpsRHBkTUNYUlhaeTNVOGNXampOLXlqUkFZMGNTaklfbDhYbXhFaWlTbnBwTi04bnRySDdhUThERDBJczFRVUpxT05EVUZ3TUttRmNWaXhBajlwcGhFOA?oc=5",
+      "publisher": "ABS-CBN",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-15T08:00:00+00:00",
+      "first_seen_at": "2026-12-04T22:03:18+00:00",
+      "summary_excerpt": "TV PATROL: AI at mga panganib sa teknolohiya tinalakay sa ASEAN Business and Investment Summit ABS-CBN",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "6219f656de1f2d48c5a6",
       "title": "DAMAC in serious talks for Australian data centre land - Certified Strategic",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbUhJNzFoTWRqVGlBUHQ2cmJZNDJlXzVxeUlmOUdsQVloRmdEYzExZjVrcjFvcDhHN094NkRaek85RXhLQ2prRWtxblJ0QmNDWjlvbzVNTXEtSFlhV2FjMy1ONXJ0cFRPd3lNZWdZdnp1Rm1CaDMydklCMkZkQnJENzVYOXk1TTQ?oc=5",
@@ -4607,6 +4719,20 @@
       "published_at": "2026-11-11T16:05:00+00:00",
       "first_seen_at": "2026-11-28T21:48:04+00:00",
       "summary_excerpt": "Solar project gives Negros Occidental P5.6M savings The Manila Times",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "c1626896e5179393f7f9",
+      "title": "Asia Pacific Solar PV News Snippets: Google Plans Over 1 GW Clean Energy In Malaysia & More - TaiyangNews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVldrMkRxb1AwY2IxTE9xQmtDRUZFRHdBc3Z5clQtUDB3amZZS2tzTUFBZHRUaUFhWGZOVDFpeC1XRUxzTXg0aDFmenB4alhNSHV0M3loUnZRbEdvLUNacks3U2VmbzFHUy1RcFNiYkVpdEI1Y1otTkUxSkY0SEp5Z2lXNVE3WXMzTTB1bzZB?oc=5",
+      "publisher": "TaiyangNews",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-11T12:03:09+00:00",
+      "first_seen_at": "2026-12-04T22:03:18+00:00",
+      "summary_excerpt": "Asia Pacific Solar PV News Snippets: Google Plans Over 1 GW Clean Energy In Malaysia & More TaiyangNews",
       "review_status": "unverified_discovery"
     },
     {
@@ -8457,6 +8583,20 @@
       "published_at": "2026-06-26T00:32:57+00:00",
       "first_seen_at": "2026-11-22T06:56:34+00:00",
       "summary_excerpt": "PhilGEPS training-notices.philgeps.gov.ph",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "7d23ea785268d1d24d67",
+      "title": "DICT Connects Mindanao to National Fiber Backbone, Advancing President Marcos Jr.’s Vision of One Connected Philippines - Department of Information and Communications Technology (DICT)",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jMWxYOFlTVHc0TFczV2dBa1VjLUNSSExBNzZpRFdieHJpUWpwNGQtUXUyMU9ZX1VET3lnQXBjUGY0U19GaDVZYkhrTnFZdFl3bmpyVQ?oc=5",
+      "publisher": "Department of Information and Communications Technology (DICT)",
+      "source_label": "DICT 数字工程索引",
+      "source_id": "dict_digital",
+      "source_method": "google_news_search",
+      "category_hint": "ict",
+      "published_at": "2026-06-19T07:00:00+00:00",
+      "first_seen_at": "2026-12-04T22:03:18+00:00",
+      "summary_excerpt": "DICT Connects Mindanao to National Fiber Backbone, Advancing President Marcos Jr.’s Vision of One Connected Philippines Department of Information and Communications Technology (DICT)",
       "review_status": "unverified_discovery"
     },
     {
