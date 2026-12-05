@@ -1,8 +1,22 @@
 {
   "schema_version": "discovery-leads-1.0",
-  "generated_at": "2026-12-04T22:03:18+00:00",
+  "generated_at": "2026-12-05T10:52:38+00:00",
   "source_note": "RSS feeds and Google News site-restricted discovery indexes; not a complete registry or verified projects. Links may be Google News redirect URLs.",
   "leads": [
+    {
+      "id": "3d4e96cb2665bd3eb8f8",
+      "title": "Ombudsman Jesus Crispin Remulla said the charges cover 28 solar energy contracts, of which 25, he said, have failed. https://tinyurl.com/mspmxt4d | via ONE News - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQanVrZ3Z2YUsxSDZWX2FoWkVIQlEyaXo4Y3pXWm9xeWVqbzFjaUNkUDUtZTliQUg1VzhDeHlTbXU0b0JWeUdnUmFUS0xwNUJkVWZKTGl2NFpwQ0IzbmZZODIwUGw4Y1dmdDUtVVZrRjFHRTN2NEhtb1poQ2tnc0FLYkxUaFNsZWRvWW5CQlRCcFd6RVNTR25ldks3TGhJa24wNGhnNUpEMnBCTVZldmhybUdYREt5blNoSTJTck5IcjVlSXI0TllFUnRVa3JQdWQ2VW0xYWpvejdIdGwwLUE?oc=5",
+      "publisher": "Facebook",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-12-04T23:41:04+00:00",
+      "first_seen_at": "2026-12-05T10:52:38+00:00",
+      "summary_excerpt": "Ombudsman Jesus Crispin Remulla said the charges cover 28 solar energy contracts, of which 25, he said, have failed. https://tinyurl.com/mspmxt4d | via ONE News Facebook",
+      "review_status": "unverified_discovery"
+    },
     {
       "id": "45f06649891dfbc9faf4",
       "title": "Security Bank backs green energy with P400-B loans - Inquirer.net",
@@ -396,6 +410,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "06bb7287aaeee28180de",
+      "title": "Families priced out of rooftop solar could benefit from new financing push in the Philippines - The Cool Down",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPekFRbm56X0NxcWttV1NpemdZZmsyYmdGMmVkajdwdTZaWVhFQ05ZWW5UWWZjQUx1SVRYcHRLMWd3a1FUUDJJSGVuUmJ4dVpnWVpkSGs4N04zRFhWVlBEVjdNemRnOS1CXzcwWUNhczJMWkMxSWNsdjY0LWdvUFEtbFp1X0V4WExBa1RPU0U3NTNNaTJj?oc=5",
+      "publisher": "The Cool Down",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-12-03T10:01:00+00:00",
+      "first_seen_at": "2026-12-05T10:52:38+00:00",
+      "summary_excerpt": "Families priced out of rooftop solar could benefit from new financing push in the Philippines The Cool Down",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "1cf25094eba3b3b1fe06",
       "title": "EV Charging Infrastructure: Five Chinese AC and DC Charger Suppliers Ranked - EIN Presswire",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ2Y0WWdSa1NwWkZtWWNnQUltckFaSU5yMDJiUjRvRFNOSlBMcFc2T3JxZFRXU0ZQdmszOFNfU1I3NlNLbFNCLVkwWW82OU1vVVR6VHdwSDVYUkMza3g3bERXUTItRk1xZHpPYUdDODZxckp4aDhOOTdZVUwzYUNqOUQ5VUlDUlBBUndsMlZqZE9HVEJhejN4LU1xQ2xxTTZINm5JeDZkazQ3WE54dHNUS011enRqLXNfeFREem5B?oc=5",
@@ -407,6 +435,20 @@
       "published_at": "2026-12-03T09:27:00+00:00",
       "first_seen_at": "2026-12-03T16:41:10+00:00",
       "summary_excerpt": "EV Charging Infrastructure: Five Chinese AC and DC Charger Suppliers Ranked EIN Presswire",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "75de597e8d66ed81ae5f",
+      "title": "EV Charging Infrastructure: Five Chinese AC and DC Charger Suppliers Ranked - EIN News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbVpXZUtwbmlQRDV5dW5XR19TMmpZanlZR01PZzIyR0NZSklPSGtsV1BUOWVIQUVqSjVGUU4zQ0tKV3YyXzcxTTJEUEhlR2N3aG5xS3g0RUQ3ZnBZM2t6U2hrOHdSYkhkaS1udTY2UklfZElub2FKYkQwNTFsYnBMRkpEZ2hnNVZGLTIxVDE1eHpjU2VGMDJkRlJRVDJYZGU5aGQyYWNvaThFODVMbnBSMGo2M1MydHM?oc=5",
+      "publisher": "EIN News",
+      "source_label": "菲律宾充电桩新闻",
+      "source_id": "ev_ph",
+      "source_method": "google_news_search",
+      "category_hint": "ev_charging",
+      "published_at": "2026-12-03T09:27:00+00:00",
+      "first_seen_at": "2026-12-05T10:52:38+00:00",
+      "summary_excerpt": "EV Charging Infrastructure: Five Chinese AC and DC Charger Suppliers Ranked EIN News",
       "review_status": "unverified_discovery"
     },
     {
@@ -519,6 +561,20 @@
       "published_at": "2026-12-02T19:04:33+00:00",
       "first_seen_at": "2026-12-03T16:41:10+00:00",
       "summary_excerpt": "The Philippines breaks ground on offshore wind port with $35.55mn contract energynews.pro",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "3e401dc9cbcf4cea86be",
+      "title": "NGCP’s massive energy storage system plan backed by regulator - Inquirer.net",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSkRzSWtONFhLWmFGcmQyUmdYMDBubXFJLThpbUhESVhFZUlScF9NTi0xczlYeENCR1BmTTVBcmJKdnNHeWFGMWVtc1VTOWpkMjJsRnZIOVE1clBRN3R5Tm93MHExVVZwRWF0NlEzeU1sdU83MERuRzB3X2FORzdOZUtSVGJWTVE1UTluNHBzc2t1bXFPUy1kX3NKRzJFUdIBowFBVV95cUxPZmlGbzZveWV5cF90blZkTFd5WEZXT3JUbTNhLXJvMDVWQUxXRkFHMjQ1Skt6eWJHVU1NN3ZwTEl3d0dfQUdXbjFwS3B1VTFTdGZUb1JUZ2VaZkhzOGxRY0NfV0dlNTFBV3JvZ1pkSTg5ZDl0UkhlQWtkbTFoaVp2RmFsemhaQ09WMzVJaEhGbFdLQ1p1SHZlaE5xMUZJdWJRTHJR?oc=5",
+      "publisher": "Inquirer.net",
+      "source_label": "菲律宾储能项目新闻",
+      "source_id": "bess_ph",
+      "source_method": "google_news_search",
+      "category_hint": "storage",
+      "published_at": "2026-12-02T18:30:00+00:00",
+      "first_seen_at": "2026-12-05T10:52:38+00:00",
+      "summary_excerpt": "NGCP’s massive energy storage system plan backed by regulator Inquirer.net",
       "review_status": "unverified_discovery"
     },
     {
@@ -883,6 +939,20 @@
       "published_at": "2026-12-01T05:18:59+00:00",
       "first_seen_at": "2026-12-02T12:31:41+00:00",
       "summary_excerpt": "Aon launches Asia data center insurance facility with $1B pre-agreed capacity TNGlobal",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "b5a05065fb848ee319c0",
+      "title": "ACEN Targets 500 MW Solar Project Completion In The Philippines By H1 2027 Amid El Niño Concerns - SolarQuarter",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN2IwdWZYQ2FtRlVOTURCa1dINVFoMG1sbnRCTXpXS1hnN1lFQm95OGJkeFlnUm9GVlA2N3ZNRk1QaFEtY1lfU2tBczBEc1U3RWFYbm42NG1TdEV5LW04UXpuSy12MFVyTEcxTnUwUnhWTkF3QkFVdnBEQjhDMUlUUTJYcVowQjNIcGhXZTFlNExwc2ZTb2RrYUlQNGdRTTBVbzN2NlNsMl8xQndnekEzaEpfWnNHTDd4UkowbzhUYmVBeGpvV0JFaFZLX1lRdw?oc=5",
+      "publisher": "SolarQuarter",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-12-01T04:25:35+00:00",
+      "first_seen_at": "2026-12-05T10:52:38+00:00",
+      "summary_excerpt": "ACEN Targets 500 MW Solar Project Completion In The Philippines By H1 2027 Amid El Niño Concerns SolarQuarter",
       "review_status": "unverified_discovery"
     },
     {
@@ -3476,6 +3546,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "c14e9dfddf371a9563f0",
+      "title": "Philippines eyeing to be SpaceX launch site — Marcos - ABS-CBN",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcncxMnlMckwwM1NjRWxvd1lHcXo2dGF3RVd4WlpMa1F1UDIxM2czdWhxbjFTU3d1XzUyTVpyejh3TDRldTZWb3RmSXZvemhnazR5MG82eHBMbEVNSUFuelFmQTVhRDRRbUpPQm5EQ2RTOGNaaHVEcmxoSnY2b0wydGNhYjEtbXoxTEx5bldGTnBlRlVKcHZGQ2JyXzNxdG9mWXNmTA?oc=5",
+      "publisher": "ABS-CBN",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "first_seen_at": "2026-12-05T10:52:38+00:00",
+      "summary_excerpt": "Philippines eyeing to be SpaceX launch site — Marcos ABS-CBN",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "cc8a07a6f58956735e60",
       "title": "Philippines to auction 6,300 MW of wind, gas power capacity by January - Daily Tribune",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZm5DeEtDRDdjYjNPb2N2LUtvNER3V1ZhYWI5d1dtbUwtNW5mWmt4Y3pSRk84Sll2bFBZNXhOVDV4THo4MjZPSUtJVkx5cldpa1FsclhOd29JcFRqd2ZxaDBGT1J6UTB2LTBJNEZHc2thbUtzQnpESzl1R1FKMXRkVHZxaVhObFZENWd3NnhxQm9fTHBXaDNpZnRlMDFsYjhUbzg3Tg?oc=5",
@@ -3683,6 +3767,20 @@
       "published_at": "2026-11-19T08:00:00+00:00",
       "first_seen_at": "2026-12-03T16:41:10+00:00",
       "summary_excerpt": "'It's cinematic': Gamers get first taste of 'Grand Theft Auto VI' ABS-CBN",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "ea6a0b5b15e892578eed",
+      "title": "Taiwan adds 1 GW of wind energy as Hai Long project goes live - Asian Power",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeE80U2ZRQnNuQVBoanZwY2pIbjhKWkw2SkZKTE5URnV6UXpoZFhicW40M2tsQ3VTZFhHcXYxRW95VEVnb2N5TnBiWmFWWGNEbFVLTUNwRzdLbFdNYW1ncUM2UHhRQ2h6YnhGUVZ5NkJYU3piMVVqMFEtYU14S2Y2WVhkR2sxbEtWUHRoVQ?oc=5",
+      "publisher": "Asian Power",
+      "source_label": "菲律宾风电项目新闻",
+      "source_id": "wind_ph",
+      "source_method": "google_news_search",
+      "category_hint": "wind",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "first_seen_at": "2026-12-05T10:52:38+00:00",
+      "summary_excerpt": "Taiwan adds 1 GW of wind energy as Hai Long project goes live Asian Power",
       "review_status": "unverified_discovery"
     },
     {
@@ -4960,6 +5058,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "646105ba2d9810afbedf",
+      "title": "Department of Energy List of Existing Power Plants as of 30 June 2026 - Department of Energy Philippines",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmYyeFpHbnl0ai10RUVQaEk2R1pZdUpGTG9JdXMxQW41SU15WXpydnc1MUNuZi1GRkpRb29LZWdoUFNWOEFRM1JZeWhkM2YzaURydVpyNHpLaXp1VFBTdHNmdFZsU0VaMjV5MXpBYlEwWUVHdkR1bmpHX2NBN0VRYWlUNnZIa1RzcTZXVTV3WDhsZkNQazAyYW1lT0xWcDdXRTRGWjNMSm1YWlk?oc=5",
+      "publisher": "Department of Energy Philippines",
+      "source_label": "DOE 官方信息索引",
+      "source_id": "doe_energy",
+      "source_method": "google_news_search",
+      "category_hint": "energy",
+      "published_at": "2026-11-10T15:18:01+00:00",
+      "first_seen_at": "2026-12-05T10:52:38+00:00",
+      "summary_excerpt": "Department of Energy List of Existing Power Plants as of 30 June 2026 Department of Energy Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "f295dedcdc6d7a62cf51",
       "title": "Alternergy plans P10-B green bond program to fund renewable projects - BusinessWorld Online",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONTZqOGVoYnpPQ1ZrVjRkaTdPeVlDYUhrZmkxQjk5MUc5Sks1a21jTURDbHNHUWNCVUhBdTRfTmhaX1JVWF9DcXExS1plVUNfbnVyXzVjT0ZpdUtldFVKV0VnVUJqci1fcjVqRnFnNHE5UlVITnB3NEFxal9iaGNQeGUxQ1dLZ2k3QlNHbUhOSFJMZUhsNEZHcFRQOGxfMWE2NFU0WUxZcENTb1RpOVhEUDdlaHNZVmNXbURYVHcxSQ?oc=5",
@@ -5520,6 +5632,20 @@
       "review_status": "unverified_discovery"
     },
     {
+      "id": "d02d1a90e1be0f837be6",
+      "title": "PNP warns vs fake social media accounts pretending to be police officials - ABS-CBN",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQenpURkk2REE5WVUxZEtER2sxVzA4N3NlSlU4UWZiWjMwb1dhUkkzaHk2Wk1IN1JIUGtWZ0JRSkVRZE54U25WVnppNG52OEhfSkRReGtOWGpwbUJXakxDMkxmUXBSTmVmMDlWOFdYMGdnVjN4OGYzN0Nkd0ZpdXBxaVg1ckliNmhKMENVN05na1pMemtxVUZ5c0dEREc5RDhRUk9UMlp6OF9HbWJjSk1DMjBHNnJpNDBhQWFZYzFxa1VVTGpuSWh3?oc=5",
+      "publisher": "ABS-CBN",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-08T08:00:00+00:00",
+      "first_seen_at": "2026-12-05T10:52:38+00:00",
+      "summary_excerpt": "PNP warns vs fake social media accounts pretending to be police officials ABS-CBN",
+      "review_status": "unverified_discovery"
+    },
+    {
       "id": "8370f1fc4c2a4f36fb11",
       "title": "Google invests $15 billion into Malaysia as Southeast Asia's data centre infrastructure ramps up - Khaosod English",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ3BmdHdTWEM2c0FfZE1pcktialpSazlGNWhXYW5VMXI4SXpPVUhDMXR2MUJXMjA5VmNxd3dlNm5qVGNGdjBuOGhOdWJFcDlLeXMyN2NyR2NROGoxWDkxZlNCWWdzVWV1RU0zTU55djAwbm93T0xNYTdPQ1pCUEFUbUd6QVpZZFNpZGJqMWdiTGdzMDdydHc2WFYtQ0x0WnRsMXRBNXpjdXQwVlhFZU5QQUkyRk16am9DRXdhOExTeVFYS3laODNjbUZ1cjV0enNodXFuYk9GdGtnZ9IB3wFBVV95cUxNSmRzYW9YRGZIX2FTVWdBQXBpbGdJUG03bjBDY2M1RXo2RzM0Rk9lR1hlTHRjdVQ3NW5qQTFaT0UzMDJZVmdaVVBjSlpMM3Y3M1BxOWtQTVlvejU3dGNYdzJwOUhlNmRNQjV5SG9EZ1dndzBIdUViTE80cllhcXo0SW5zSFVqOHhZWk80X00zTmF5dEotX2g0TTNTaVVsYmw0bjBNU3JuWl80RG4xWjhxNjdpbEdoUlhqcWFnNjFHUy15aWNZM1pDVXZIVkllRkIwVE5TUkFtX3dDdklFNUd3?oc=5",
@@ -5755,6 +5881,34 @@
       "published_at": "2026-11-06T08:00:00+00:00",
       "first_seen_at": "2026-12-01T04:46:54+00:00",
       "summary_excerpt": "Video. Switzerland: Giant banner targets Big Tech outside data centre site Euronews.com",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "4fb3e5047667737dd36c",
+      "title": "The Philippines’ ‘solar surge’ leaves many Filipinos behind - Power Philippines",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVkY2SGhBSU9DU3hfeHhyZjdGS2hnU3JqbTRtaFhsUTE5eG8tUXBOMmFwS3NtM25wTnlhbW5rdnlCUE53UVFRWFNmSmFHSE15WFFjQndkZF9hTldvYy1HUHFja3RfNlVkNVZ3YW5NMVZNcDJ1VFh5WTFZU00xUFJQWHJNNmp0UnNHajVfdlVzVQ?oc=5",
+      "publisher": "Power Philippines",
+      "source_label": "菲律宾光伏项目新闻",
+      "source_id": "solar_ph",
+      "source_method": "google_news_search",
+      "category_hint": "solar_ground",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "first_seen_at": "2026-12-05T10:52:38+00:00",
+      "summary_excerpt": "The Philippines’ ‘solar surge’ leaves many Filipinos behind Power Philippines",
+      "review_status": "unverified_discovery"
+    },
+    {
+      "id": "a3785747b228f6c5555d",
+      "title": "Protesters break into Microsoft AI data centre site in Amsterdam - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObi05U2MzWm9nMG9FTDZjOTNvMzJDMU52ZnUtZFVSM0p4bmwxbDNZMzVZenVTUkx5VUJrdktMbmZzYm1kSDlUTUJlYVdvclFYX0ZCRE8xbGpNb01md3JSLTJuXzhqQ1lVNUFuZzNXR3FMdGNwOUN0bktHREVIUktrdHVhZXh6M0cxRDRWMVlOUDVkUzNSNGFKS3JZVmw4dUhfTWRQOFZRVTFlODhyLTJZdC1lRDlaUdIBuwFBVV95cUxNOXJqRHBibVM2S1FXV1NDTEZzbmh3REk2MmtWaUxaNWFtcXZrbEJiWU53b2cwd2J3RWtxbWVudVJMQnkzV2oyS2RqendRQ2tLODFmMHpfMlJjaldlQ1FLWndmbWFIeXBFR19iQVBKc1EzZk5YeFJ5TFFOSlFvMVNrOHVubnZ2aVVvcnNuWl9JeHB4ZGI5RXFJZWhnTlV3ZVRNbVM0MU5rNF9Uc2k3RkRFc0p2NlRUMExJUG13?oc=5",
+      "publisher": "Al Jazeera",
+      "source_label": "菲律宾数据中心建设新闻",
+      "source_id": "datacenter_ph",
+      "source_method": "google_news_search",
+      "category_hint": "smart_datacenter",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "first_seen_at": "2026-12-05T10:52:38+00:00",
+      "summary_excerpt": "Protesters break into Microsoft AI data centre site in Amsterdam Al Jazeera",
       "review_status": "unverified_discovery"
     },
     {
